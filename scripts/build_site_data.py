@@ -146,6 +146,11 @@ def performance_for(prices: pd.DataFrame | None) -> dict[str, float | None]:
     }
 
 
+def nav_type_of(row: dict[str, Any]) -> str:
+    value = row.get("nav_type")
+    return str(value) if isinstance(value, str) and value else "published"
+
+
 def latest_nav_by_fund(nav_history: pd.DataFrame) -> dict[str, dict[str, Any]]:
     if nav_history.empty:
         return {}
@@ -165,6 +170,7 @@ def latest_nav_by_fund(nav_history: pd.DataFrame) -> dict[str, dict[str, Any]]:
             "nav_date": row["nav_date"].date().isoformat(),
             "source_url": str(row["source_url"]),
             "captured_at_utc": row["captured_at_utc"].isoformat().replace("+00:00", "Z"),
+            "nav_type": nav_type_of(row),
         }
         for row in latest.to_dict(orient="records")
     }
@@ -317,7 +323,10 @@ def latest_generated_timestamp_from_easyequities(holdings_history: pd.DataFrame,
         if not captured.empty:
             timestamps.append(captured.max())
     if not nav_history.empty and "captured_at_utc" in nav_history.columns:
-        captured = pd.to_datetime(nav_history["captured_at_utc"], utc=True, errors="coerce").dropna()
+        published = nav_history
+        if "nav_type" in nav_history.columns:
+            published = nav_history[nav_history["nav_type"].fillna("published") == "published"]
+        captured = pd.to_datetime(published["captured_at_utc"], utc=True, errors="coerce").dropna()
         if not captured.empty:
             timestamps.append(captured.max())
     if not timestamps:
