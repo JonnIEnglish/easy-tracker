@@ -257,7 +257,7 @@ function fundCard(f) {
   const gp = g.difference_pct, gcls = g.status === "premium" ? "warn" : g.status === "discount" ? "pos" : "";
   return `<a class="card fundcard" href="#${f.slug}"><div class="row spread"><span class="nm">${f.code}</span>${isN(gp) ? `<span class="pill ${gcls}">${pct(gp)} ${g.status === "near_nav" ? "≈ NAV" : g.status}</span>` : ""}</div>
   <div class="full">${esc(f.name)}</div>
-  <div class="big">${rand(f.nav?.value_zac)} <span class="muted" style="font-size:12px;font-weight:400">NAV ${fdate(f.nav?.nav_date)}</span></div>
+  <div class="big">${rand(f.nav?.value_zac)} <span class="muted" style="font-size:12px;font-weight:400">${f.nav?.nav_type === "estimated" ? "est. NAV" : "NAV"} ${fdate(f.nav?.nav_date)}</span></div>
   <div class="chips"><span class="chip"><b>1d</b>${delta(n.d1)}</span><span class="chip"><b>7d</b>${delta(n.d7)}</span><span class="chip"><b>30d</b>${delta(n.d30)}</span><span class="chip"><b>90d</b>${delta(n.d90)}</span></div>
   <div class="row spread"><span>${spark(series, 130, 30, css("--s1"))}</span><span class="muted" style="font-size:12px">${f.concentration.positions} positions · top10 ${num(f.concentration.top10_pct, 0)}%</span></div></a>`;
 }
@@ -273,7 +273,7 @@ function viewOverview() {
   const bucketColors = { "Offshore equity": "--s1", "SA equity": "--s2", "Funds & bonds (direct)": "--s3", "Cash": "--s4" };
   return `<div class="grid g3">${F.map(fundCard).join("")}</div>
   <div class="grid g21 mt">
-    <section class="card"><div class="row spread"><div><h2>Performance compared</h2><p class="hint">Published NAV, rebased to 100 at the start of the common window. Past performance only — funds started tracking ${fdate(F[0].series.nav[0]?.[0], true)}.</p></div>${rangeSeg()}</div>
+    <section class="card"><div class="row spread"><div><h2>Performance compared</h2><p class="hint">NAV, rebased to 100 at the start of the common window. Past performance only — funds started tracking ${fdate(F[0].series.nav[0]?.[0], true)}.</p></div>${rangeSeg()}</div>
       <div class="chart" id="cmp"></div><div class="legend" id="cmpLegend"></div></section>
     <section class="card"><h2>Key takeaways</h2><p class="hint">Auto-generated from the latest data</p><ul class="insights">${ins.map(i => `<li><span class="ic">${i[0]}</span><span>${i[1]}</span></li>`).join("")}</ul></section>
   </div>
@@ -320,13 +320,13 @@ function viewFund(f) {
   const newCut = ms(f.snapshot_date) - 30 * 864e5;
   return `<div class="row spread" style="margin-bottom:12px"><div><h2 style="font-size:18px">${esc(f.name)} <span class="pill">${f.code}</span></h2><p class="hint" style="margin:0">Holdings as of ${fdate(f.snapshot_date, true)} · ${f.snapshots} daily snapshots · <a href="${esc(f.instrument_page)}" target="_blank" rel="noopener">EasyETFs page ↗</a></p></div></div>
   <div class="kpis">
-    ${kpi("NAV", rand(f.nav?.value_zac), "published " + fdate(f.nav?.nav_date))}
+    ${kpi(f.nav?.nav_type === "estimated" ? "NAV (estimated)" : "NAV", rand(f.nav?.value_zac), (f.nav?.nav_type === "estimated" ? "estimated " : "published ") + fdate(f.nav?.nav_date))}
     ${kpi("Market price", rand(f.market?.value_zac), f.market_ticker + " · " + fdate(f.market?.price_at_utc))}
     ${kpi("Premium / discount", `<span class="${gp > 0.25 ? "" : cls(gp)}">${pct(gp)}</span>`, p.percentile != null ? `${p.percentile}th percentile of history` : "")}
     ${kpi("1 day", delta(n.d1), "NAV")}${kpi("7 days", delta(n.d7), "NAV")}${kpi("30 days", delta(n.d30), "NAV")}${kpi("90 days", delta(n.d90), "NAV")}
     ${kpi("Since tracking", delta(n.since_start), "from " + fdate(f.series.nav[0]?.[0]))}
   </div>
-  <section class="card mt"><div class="row spread"><div><h2>NAV vs market price</h2><p class="hint">Rand per unit. NAV is the fund's published value; market price is the last JSE close.</p></div>${rangeSeg()}</div>
+  <section class="card mt"><div class="row spread"><div><h2>NAV vs market price</h2><p class="hint">Rand per unit. NAV is the fund's published value, estimated from daily holdings and closing prices since EasyETFs stopped publishing it on 20 Nov 2026; market price is the last JSE close.</p></div>${rangeSeg()}</div>
     <div class="chart" id="navchart"></div><div class="legend"><span><i style="background:var(--s1);display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px"></i>NAV</span><span><i style="background:var(--s2);display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px"></i>Market price</span></div></section>
   <div class="grid g2 mt">
     <section class="card"><h2>Premium / discount to NAV</h2><p class="hint">Blue = premium, orange = discount. Avg ${pct(p.mean_pct)}, range ${pct(p.min_pct)} to ${pct(p.max_pct)}; ${num(p.pct_days_premium, 0)}% of days at a premium, ${num(p.pct_days_discount, 0)}% at a discount.</p><div class="chart" id="premchart"></div></section>
@@ -408,7 +408,7 @@ async function init() {
   try { D = await (await fetch("data.json?" + Date.now())).json(); } catch (e) { $("#view").innerHTML = `<div class="err">Couldn't load data.json.</div>`; return; }
   const gen = D.generated_at_utc, stale = (Date.now() - new Date(gen)) > 3 * 864e5;
   $("#fresh").innerHTML = `<span class="dot ${stale ? "stale" : ""}"></span>Updated ${ago(gen)} · ${new Date(gen).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" })}`;
-  $("#foot").innerHTML = `Data: EasyETFs daily PCF holdings files, EasyEquities published NAV and JSE closing prices (Yahoo Finance), captured by a scheduled GitHub Action. Premium/discount compares the latest published NAV with the most recent market close, so timing differences between the two add noise. Stock moves come from Yahoo Finance. Informational only — not investment advice.`;
+  $("#foot").innerHTML = `Data: EasyETFs daily PCF holdings files, EasyEquities published NAV (estimated from holdings × closing prices less TER after 20 Nov 2026, when the instrument pages stopped showing it) and JSE closing prices (Yahoo Finance), captured by a scheduled GitHub Action. Premium/discount compares the latest published NAV with the most recent market close, so timing differences between the two add noise. Stock moves come from Yahoo Finance. Informational only — not investment advice.`;
   window.addEventListener("hashchange", () => { scrollTo(0, 0); render(); });
   let t; window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(redraw, 120); });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", render);

@@ -5,6 +5,7 @@ funds:
     holdings_url_template: "https://easyetf-constituents.s3.us-west-2.amazonaws.com/EASYGE_PCF_ZAR_{yyyymmdd}.csv"
     instrument_page: "https://etfs.easyequities.co.za/easyetf-instrument-page/easyge"
     market_ticker: "EASYGE.JO"
+    ter_pct: 0.78  # total expense ratio, used for the estimated NAV fee drag
 
   - code: EASYAI
     slug: easyai
@@ -12,6 +13,7 @@ funds:
     holdings_url_template: "https://easyetf-constituents.s3.us-west-2.amazonaws.com/EASYAI_PCF_ZAR_{yyyymmdd}.csv"
     instrument_page: "https://etfs.easyequities.co.za/easyetf-instrument-page/easyai"
     market_ticker: "EASYAI.JO"
+    ter_pct: 0.89  # total expense ratio, used for the estimated NAV fee drag
 
   - code: EASYBF
     slug: easybalanced
@@ -19,6 +21,7 @@ funds:
     holdings_url_template: "https://easyetf-constituents.s3.us-west-2.amazonaws.com/EASYBF_PCF_ZAR_{yyyymmdd}.csv"
     instrument_page: "https://etfs.easyequities.co.za/easyetf-instrument-page/easybf"
     market_ticker: "EASYBF.JO"
+    ter_pct: 0.97  # total expense ratio, used for the estimated NAV fee drag
 
 max_holdings_lookback_days: 21
 site_dir: site

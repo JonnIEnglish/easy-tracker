@@ -17,7 +17,7 @@ The hourly GitHub Action:
 1. Looks back for the latest holdings CSV for each fund.
 2. Saves new raw CSVs under `data/raw/<fund>/`.
 3. Appends normalized rows to `data/holdings_history.csv`.
-4. Captures published NAV observations into `data/nav_history.csv`.
+4. Captures published NAV observations into `data/nav_history.csv`. EasyETFs removed the "Price / NAV" field from its instrument pages around 20 Nov 2026. When it is missing, the job raises a GitHub Actions warning and appends an **estimated** NAV instead (`nav_type=estimated`, see `scripts/estimate_nav.py`). The estimate carries the last NAV forward using the day's PCF weights, closing prices converted to rand, and the fund's TER (`ter_pct` in `config/funds.yml`). Over six months of published NAVs it tracked within about 0.8%. Published NAVs take over again automatically if the field returns.
 5. Captures latest public ETF market prices into `data/market_price_history.csv`.
 6. Combines hourly NAV and market price observations into `data/nav_price_history.csv`.
 7. Builds `site/data.json` (analytics in `scripts/analytics.py`) for the static dashboard in `site/index.html`.
