@@ -142,6 +142,7 @@ EASYAI,6775.29,2026-11-27,estimate:pcf-weights+yfinance-closes,2026-12-02T06:55:
 EASYAI,7054.22,2026-11-30,estimate:pcf-weights+yfinance-closes,2026-12-02T06:55:22Z,estimated
 EASYAI,7296.78,2026-12-01,estimate:pcf-weights+yfinance-closes,2026-12-02T06:55:22Z,estimated
 EASYAI,7657.64,2026-12-02,estimate:pcf-weights+yfinance-closes,2026-12-02T06:55:22Z,estimated
+EASYAI,7624.09,2026-12-03,estimate:pcf-weights+yfinance-closes,2026-12-03T11:36:47Z,estimated
 EASYBF,1474.14,2026-05-09,https://etfs.easyequities.co.za/easyetf-instrument-page/easybf,2026-05-09T23:05:20Z,published
 EASYBF,1474.14,2026-05-10,https://etfs.easyequities.co.za/easyetf-instrument-page/easybf,2026-05-10T04:15:36Z,published
 EASYBF,1463.9,2026-05-11,https://etfs.easyequities.co.za/easyetf-instrument-page/easybf,2026-05-11T08:36:46Z,published
@@ -285,6 +286,7 @@ EASYBF,1167.3,2026-11-27,estimate:pcf-weights+yfinance-closes,2026-12-02T06:55:2
 EASYBF,1169.84,2026-11-30,estimate:pcf-weights+yfinance-closes,2026-12-02T06:55:22Z,estimated
 EASYBF,1197.72,2026-12-01,estimate:pcf-weights+yfinance-closes,2026-12-02T06:55:22Z,estimated
 EASYBF,1197.68,2026-12-02,estimate:pcf-weights+yfinance-closes,2026-12-02T06:55:22Z,estimated
+EASYBF,1203.13,2026-12-03,estimate:pcf-weights+yfinance-closes,2026-12-03T11:36:47Z,estimated
 EASYGE,1777.88,2026-05-09,https://etfs.easyequities.co.za/easyetf-instrument-page/easyge,2026-05-09T23:05:20Z,published
 EASYGE,1777.88,2026-05-10,https://etfs.easyequities.co.za/easyetf-instrument-page/easyge,2026-05-10T04:15:36Z,published
 EASYGE,1809.45,2026-05-11,https://etfs.easyequities.co.za/easyetf-instrument-page/easyge,2026-05-11T08:36:46Z,published
@@ -428,3 +430,4 @@ EASYGE,1206.69,2026-11-27,estimate:pcf-weights+yfinance-closes,2026-12-02T06:55:
 EASYGE,1253.67,2026-11-30,estimate:pcf-weights+yfinance-closes,2026-12-02T06:55:22Z,estimated
 EASYGE,1297.39,2026-12-01,estimate:pcf-weights+yfinance-closes,2026-12-02T06:55:22Z,estimated
 EASYGE,1353.48,2026-12-02,estimate:pcf-weights+yfinance-closes,2026-12-02T06:55:22Z,estimated
+EASYGE,1354.84,2026-12-03,estimate:pcf-weights+yfinance-closes,2026-12-03T11:36:47Z,estimated
