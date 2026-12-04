@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "generated_at_utc": "2026-12-03T11:36:46Z",
+  "generated_at_utc": "2026-12-04T17:59:23Z",
   "funds": [
     {
       "code": "EASYGE",
@@ -8,72 +8,72 @@
       "name": "EasyETFs Global Equity Actively Managed ETF",
       "instrument_page": "https://etfs.easyequities.co.za/easyetf-instrument-page/easyge",
       "market_ticker": "EASYGE.JO",
-      "snapshot_date": "2026-12-03",
-      "snapshots": 142,
+      "snapshot_date": "2026-12-04",
+      "snapshots": 143,
       "nav": {
-        "value_zac": 1354.84,
-        "nav_date": "2026-12-03",
+        "value_zac": 1387.57,
+        "nav_date": "2026-12-04",
         "source_url": "estimate:pcf-weights+yfinance-closes",
-        "captured_at_utc": "2026-12-03T11:36:47Z",
+        "captured_at_utc": "2026-12-04T17:59:23Z",
         "nav_type": "estimated"
       },
       "market": {
         "ticker": "EASYGE.JO",
-        "value_zac": 1355.0,
+        "value_zac": 1313.0,
         "source": "yfinance",
-        "price_at_utc": "2026-12-02T22:00:00Z",
-        "captured_at_utc": "2026-12-03T11:36:51Z"
+        "price_at_utc": "2026-12-03T22:00:00Z",
+        "captured_at_utc": "2026-12-04T17:59:28Z"
       },
       "gap": {
-        "status": "near_nav",
-        "difference_zac": 0.16000000000008185,
-        "difference_pct": 0.011809512562375031,
+        "status": "discount",
+        "difference_zac": -74.56999999999994,
+        "difference_pct": -5.374143286464823,
         "label": "estimated premium/discount to NAV"
       },
       "nav_returns": {
-        "d1": 0.1,
-        "d7": 12.56,
-        "d30": 3.149,
-        "d90": -8.471,
+        "d1": 2.416,
+        "d7": 14.99,
+        "d30": 5.641,
+        "d90": -6.26,
         "ytd": null,
-        "since_start": -23.795
+        "since_start": -21.954
       },
       "market_returns": {
-        "d1": 5.777,
-        "d7": 12.169,
-        "d30": -1.239,
-        "d90": -10.027,
+        "d1": -3.1,
+        "d7": 9.691,
+        "d30": -4.3,
+        "d90": -12.815,
         "ytd": null,
-        "since_start": -25.303
+        "since_start": -27.619
       },
       "risk": {
-        "vol_ann_pct": 57.41,
+        "vol_ann_pct": 57.31,
         "max_drawdown_pct": -42.63,
         "max_drawdown_date": "2026-11-06",
-        "current_drawdown_pct": -30.62,
+        "current_drawdown_pct": -28.95,
         "best_day_pct": 9.79,
         "best_day_date": "2026-11-24",
         "worst_day_pct": -18.02,
         "worst_day_date": "2026-11-06",
-        "up_days_pct": 52.1,
-        "observations": 142,
+        "up_days_pct": 52.4,
+        "observations": 143,
         "high": 1952.9,
         "high_date": "2026-06-22",
         "low": 1120.33,
         "low_date": "2026-11-06",
-        "range_position_pct": 28.2
+        "range_position_pct": 32.1
       },
       "premium": {
-        "current_pct": 0.012,
-        "mean_pct": 0.507,
-        "median_pct": 0.907,
+        "current_pct": -5.374,
+        "mean_pct": 0.464,
+        "median_pct": 0.903,
         "max_pct": 7.379,
         "min_pct": -14.31,
-        "pct_days_premium": 58.8,
-        "pct_days_discount": 32.4,
-        "zscore": -0.19,
-        "percentile": 35.0,
-        "observations": 136
+        "pct_days_premium": 58.4,
+        "pct_days_discount": 32.8,
+        "zscore": -2.23,
+        "percentile": 3.0,
+        "observations": 137
       },
       "series": {
         "nav": [
@@ -648,6 +648,10 @@
           [
             "2026-12-03",
             1354.84
+          ],
+          [
+            "2026-12-04",
+            1387.57
           ]
         ],
         "market": [
@@ -1190,6 +1194,10 @@
           [
             "2026-12-02",
             1355.0
+          ],
+          [
+            "2026-12-03",
+            1313.0
           ]
         ],
         "premium": [
@@ -1736,26 +1744,30 @@
           [
             "2026-12-03",
             0.012
+          ],
+          [
+            "2026-12-04",
+            -5.374
           ]
         ]
       },
       "concentration": {
         "positions": 32,
-        "total_weight": 99.73,
-        "cash_pct": 11.14,
-        "top1_pct": 6.87,
-        "top5_pct": 26.52,
-        "top10_pct": 44.88,
+        "total_weight": 99.82,
+        "cash_pct": 10.93,
+        "top1_pct": 6.97,
+        "top5_pct": 26.64,
+        "top10_pct": 45.21,
         "hhi": 0.0398,
-        "effective_n": 25.2,
+        "effective_n": 25.1,
         "currency": {
-          "USD": 94.83,
-          "EUR": 4.46,
-          "ZAR": 0.44
+          "USD": 94.88,
+          "EUR": 4.51,
+          "ZAR": 0.43
         },
         "kind": {
-          "equity": 88.59,
-          "cash": 11.14
+          "equity": 88.89,
+          "cash": 10.93
         }
       },
       "snapshot_stats": [
@@ -2752,6 +2764,13 @@
           "cash_pct": 11.14,
           "top10_pct": 44.88,
           "positions": 32
+        },
+        {
+          "date": "2026-12-04",
+          "turnover_pct": 1.2,
+          "cash_pct": 10.93,
+          "top10_pct": 45.21,
+          "positions": 32
         }
       ],
       "holdings": [
@@ -2760,20 +2779,19 @@
           "kind": "cash",
           "currency": "USD",
           "ticker": null,
-          "weight": 10.7,
-          "chg_1": 0.0,
-          "chg_7d": -1.5,
-          "chg_30d": 6.12,
-          "chg_start": 4.84,
+          "weight": 10.5,
+          "chg_1": -0.2,
+          "chg_7d": -1.7,
+          "chg_30d": 5.92,
+          "chg_start": 4.64,
           "peak_weight": 13.4,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-26",
-          "days_held": 191,
+          "days_held": 192,
           "since_start": false,
           "perf": null,
           "contrib_30d": null,
           "spark": [
-            4.73,
             4.73,
             4.62,
             4.5,
@@ -2817,7 +2835,8 @@
             12.2,
             11.7,
             10.7,
-            10.7
+            10.7,
+            10.5
           ]
         },
         {
@@ -2825,24 +2844,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "LITE",
-          "weight": 6.87,
+          "weight": 6.97,
           "chg_1": 0.1,
-          "chg_7d": 0.54,
-          "chg_30d": -0.93,
-          "chg_start": -2.87,
+          "chg_7d": 0.65,
+          "chg_30d": -0.83,
+          "chg_start": -2.77,
           "peak_weight": 10.7,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 1.2,
-            "d7": 23.24,
-            "d30": -14.18
+            "d1": -4.26,
+            "d7": 13.97,
+            "d30": -6.42
           },
-          "contrib_30d": -0.974,
+          "contrib_30d": -0.447,
           "spark": [
-            8.77,
             8.74,
             9.18,
             9.27,
@@ -2886,7 +2904,8 @@
             6.32,
             6.56,
             6.77,
-            6.87
+            6.87,
+            6.97
           ]
         },
         {
@@ -2894,24 +2913,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "FIX",
-          "weight": 5.57,
-          "chg_1": 0.1,
-          "chg_7d": -0.03,
-          "chg_30d": 0.32,
-          "chg_start": -1.61,
+          "weight": 5.46,
+          "chg_1": -0.11,
+          "chg_7d": -0.13,
+          "chg_30d": 0.21,
+          "chg_start": -1.72,
           "peak_weight": 7.18,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 1.75,
-            "d7": 13.09,
-            "d30": 3.7
+            "d1": -5.2,
+            "d7": 5.05,
+            "d30": 8.73
           },
-          "contrib_30d": 0.206,
+          "contrib_30d": 0.477,
           "spark": [
-            5.75,
             5.7,
             5.67,
             5.66,
@@ -2955,7 +2973,8 @@
             5.59,
             5.52,
             5.47,
-            5.57
+            5.57,
+            5.46
           ]
         },
         {
@@ -2963,24 +2982,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "COHR",
-          "weight": 5.0,
-          "chg_1": -0.09,
-          "chg_7d": 0.72,
-          "chg_30d": 1.26,
-          "chg_start": -0.05,
+          "weight": 5.04,
+          "chg_1": 0.04,
+          "chg_7d": 0.77,
+          "chg_30d": 1.3,
+          "chg_start": -0.01,
           "peak_weight": 6.1,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -1.96,
-            "d7": 32.85,
-            "d30": 30.35
+            "d1": -6.92,
+            "d7": 12.32,
+            "d30": 28.84
           },
-          "contrib_30d": 1.518,
+          "contrib_30d": 1.454,
           "spark": [
-            4.32,
             4.25,
             4.6,
             4.72,
@@ -3024,7 +3042,8 @@
             4.27,
             4.68,
             5.09,
-            5.0
+            5.0,
+            5.04
           ]
         },
         {
@@ -3032,24 +3051,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "FORM",
-          "weight": 4.64,
-          "chg_1": -0.03,
-          "chg_7d": -0.06,
-          "chg_30d": -0.23,
-          "chg_start": -0.89,
+          "weight": 4.82,
+          "chg_1": 0.18,
+          "chg_7d": 0.13,
+          "chg_30d": -0.05,
+          "chg_start": -0.71,
           "peak_weight": 6.57,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -0.84,
-            "d7": 12.32,
-            "d30": -6.94
+            "d1": -6.45,
+            "d7": 8.94,
+            "d30": -4.93
           },
-          "contrib_30d": -0.322,
+          "contrib_30d": -0.237,
           "spark": [
-            6.0,
             6.57,
             6.37,
             6.23,
@@ -3093,7 +3111,8 @@
             4.69,
             4.64,
             4.67,
-            4.64
+            4.64,
+            4.82
           ]
         },
         {
@@ -3101,24 +3120,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "BE",
-          "weight": 4.44,
-          "chg_1": -0.02,
-          "chg_7d": 1.02,
-          "chg_30d": 0.68,
-          "chg_start": -1.24,
+          "weight": 4.35,
+          "chg_1": -0.09,
+          "chg_7d": 0.94,
+          "chg_30d": 0.59,
+          "chg_start": -1.33,
           "peak_weight": 6.58,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -0.63,
-            "d7": 47.68,
-            "d30": 15.05
+            "d1": -3.75,
+            "d7": 34.14,
+            "d30": 9.12
           },
-          "contrib_30d": 0.668,
+          "contrib_30d": 0.397,
           "spark": [
-            4.41,
             4.19,
             4.1,
             4.15,
@@ -3162,7 +3180,8 @@
             3.41,
             3.5,
             4.46,
-            4.44
+            4.44,
+            4.35
           ]
         },
         {
@@ -3170,24 +3189,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "MPWR",
-          "weight": 4.15,
-          "chg_1": -0.16,
-          "chg_7d": 0.04,
-          "chg_30d": 0.48,
-          "chg_start": 4.15,
+          "weight": 4.3,
+          "chg_1": 0.15,
+          "chg_7d": 0.2,
+          "chg_30d": 0.63,
+          "chg_start": 4.3,
           "peak_weight": 4.32,
           "first_seen": "2026-05-25",
           "held_since": "2026-05-25",
-          "days_held": 192,
+          "days_held": 193,
           "since_start": false,
           "perf": {
-            "d1": -3.8,
-            "d7": 14.81,
-            "d30": 10.26
+            "d1": -6.87,
+            "d7": 7.34,
+            "d30": 7.67
           },
-          "contrib_30d": 0.426,
+          "contrib_30d": 0.33,
           "spark": [
-            3.16,
             3.14,
             3.09,
             3.18,
@@ -3231,7 +3249,8 @@
             4.1,
             4.18,
             4.31,
-            4.15
+            4.15,
+            4.3
           ]
         },
         {
@@ -3239,24 +3258,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "ATI",
-          "weight": 4.03,
-          "chg_1": 0.06,
+          "weight": 4.02,
+          "chg_1": -0.01,
           "chg_7d": -0.05,
-          "chg_30d": 0.55,
-          "chg_start": 4.03,
+          "chg_30d": 0.54,
+          "chg_start": 4.02,
           "peak_weight": 4.08,
           "first_seen": "2026-07-09",
           "held_since": "2026-07-09",
-          "days_held": 147,
+          "days_held": 148,
           "since_start": false,
           "perf": {
-            "d1": 1.44,
-            "d7": 12.47,
-            "d30": 13.08
+            "d1": -0.26,
+            "d7": 10.93,
+            "d30": 12.36
           },
-          "contrib_30d": 0.527,
+          "contrib_30d": 0.497,
           "spark": [
-            2.97,
             2.98,
             2.93,
             2.87,
@@ -3300,283 +3318,8 @@
             4.07,
             4.04,
             3.97,
-            4.03
-          ]
-        },
-        {
-          "instrument": "CIENA CORP",
-          "kind": "equity",
-          "currency": "USD",
-          "ticker": "CIEN",
-          "weight": 3.5,
-          "chg_1": -0.05,
-          "chg_7d": 0.18,
-          "chg_30d": 0.17,
-          "chg_start": -1.85,
-          "peak_weight": 5.67,
-          "first_seen": "2026-05-08",
-          "held_since": "2026-05-08",
-          "days_held": 209,
-          "since_start": true,
-          "perf": {
-            "d1": -1.61,
-            "d7": 20.0,
-            "d30": 2.46
-          },
-          "contrib_30d": 0.086,
-          "spark": [
-            3.28,
-            3.25,
-            3.42,
-            3.44,
-            3.43,
-            3.85,
-            3.96,
-            3.9,
-            4.05,
-            3.9,
-            3.88,
-            3.69,
-            3.74,
-            3.63,
-            3.7,
-            3.73,
-            3.85,
-            3.76,
-            3.77,
-            3.82,
-            3.8,
-            3.85,
-            3.72,
-            3.63,
-            3.33,
-            3.38,
-            3.15,
-            3.16,
-            3.25,
-            3.33,
-            3.43,
-            3.48,
-            3.42,
-            3.3,
-            3.37,
-            3.37,
-            3.36,
-            3.27,
-            3.37,
-            3.25,
-            3.32,
-            3.31,
-            3.36,
-            3.55,
-            3.5
-          ]
-        },
-        {
-          "instrument": "QUANTA SERVICES",
-          "kind": "equity",
-          "currency": "USD",
-          "ticker": "PWR",
-          "weight": 3.36,
-          "chg_1": 0.14,
-          "chg_7d": 0.19,
-          "chg_30d": 0.37,
-          "chg_start": 0.3,
-          "peak_weight": 3.36,
-          "first_seen": "2026-05-08",
-          "held_since": "2026-05-08",
-          "days_held": 209,
-          "since_start": true,
-          "perf": {
-            "d1": 4.19,
-            "d7": 20.21,
-            "d30": 9.43
-          },
-          "contrib_30d": 0.317,
-          "spark": [
-            2.48,
-            2.44,
-            2.45,
-            2.44,
-            2.47,
-            2.56,
-            2.55,
-            2.58,
-            2.61,
-            2.75,
-            2.74,
-            2.78,
-            2.77,
-            2.83,
-            2.73,
-            2.67,
-            2.63,
-            2.64,
-            2.64,
-            2.64,
-            2.57,
-            2.64,
-            2.78,
-            2.89,
-            2.99,
-            3.04,
-            2.86,
-            2.88,
-            2.93,
-            2.93,
-            2.89,
-            2.94,
-            3.02,
-            3.08,
-            3.13,
-            3.13,
-            3.09,
-            3.21,
-            3.19,
-            3.3,
-            3.17,
-            3.17,
-            3.13,
-            3.22,
-            3.36
-          ]
-        },
-        {
-          "instrument": "GRAHAM CORP",
-          "kind": "equity",
-          "currency": "USD",
-          "ticker": "GHM",
-          "weight": 3.32,
-          "chg_1": -0.17,
-          "chg_7d": -0.19,
-          "chg_30d": 0.45,
-          "chg_start": 0.66,
-          "peak_weight": 3.74,
-          "first_seen": "2026-05-08",
-          "held_since": "2026-05-08",
-          "days_held": 209,
-          "since_start": true,
-          "perf": {
-            "d1": -4.87,
-            "d7": 7.57,
-            "d30": 12.92
-          },
-          "contrib_30d": 0.429,
-          "spark": [
-            2.76,
-            2.76,
-            2.71,
-            2.78,
-            2.76,
-            2.65,
-            2.59,
-            2.59,
-            2.57,
-            2.71,
-            2.6,
-            2.61,
-            2.58,
-            2.58,
-            2.57,
-            2.59,
-            2.52,
-            2.6,
-            2.7,
-            2.69,
-            2.66,
-            2.61,
-            2.64,
-            2.74,
-            2.87,
-            2.88,
-            3.41,
-            3.51,
-            3.7,
-            3.74,
-            3.48,
-            3.52,
-            3.52,
-            3.52,
-            3.44,
-            3.45,
-            3.43,
-            3.38,
-            3.38,
-            3.44,
-            3.51,
-            3.5,
-            3.47,
-            3.49,
-            3.32
-          ]
-        },
-        {
-          "instrument": "MOOG INC-CLASS A",
-          "kind": "equity",
-          "currency": "USD",
-          "ticker": "MOG-A",
-          "weight": 3.27,
-          "chg_1": 0.07,
-          "chg_7d": -0.31,
-          "chg_30d": -0.01,
-          "chg_start": 3.27,
-          "peak_weight": 3.66,
-          "first_seen": "2026-08-14",
-          "held_since": "2026-08-14",
-          "days_held": 111,
-          "since_start": false,
-          "perf": {
-            "d1": 2.0,
-            "d7": 3.99,
-            "d30": -2.57
-          },
-          "contrib_30d": -0.084,
-          "spark": [
-            2.81,
-            2.76,
-            2.76,
-            2.7,
-            2.63,
-            2.55,
-            2.5,
-            2.61,
-            2.56,
-            2.8,
-            2.84,
-            2.98,
-            3.0,
-            3.15,
-            3.11,
-            3.11,
-            3.07,
-            3.12,
-            3.15,
-            3.2,
-            3.0,
-            2.88,
-            3.03,
-            3.11,
-            3.28,
-            3.19,
-            3.3,
-            3.29,
-            3.22,
-            3.29,
-            3.16,
-            3.18,
-            3.24,
-            3.31,
-            3.27,
-            3.32,
-            3.29,
-            3.66,
-            3.45,
-            3.5,
-            3.58,
-            3.57,
-            3.46,
-            3.2,
-            3.27
+            4.03,
+            4.02
           ]
         },
         {
@@ -3584,24 +3327,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "CRWD",
-          "weight": 3.15,
-          "chg_1": 0.09,
-          "chg_7d": 0.02,
-          "chg_30d": 0.05,
-          "chg_start": 3.15,
+          "weight": 3.48,
+          "chg_1": 0.33,
+          "chg_7d": 0.36,
+          "chg_30d": 0.38,
+          "chg_start": 3.48,
           "peak_weight": 3.51,
           "first_seen": "2026-08-14",
           "held_since": "2026-08-14",
-          "days_held": 111,
+          "days_held": 112,
           "since_start": false,
           "perf": {
-            "d1": 2.7,
-            "d7": 14.31,
-            "d30": -1.06
+            "d1": -3.05,
+            "d7": 21.24,
+            "d30": 9.27
           },
-          "contrib_30d": -0.033,
+          "contrib_30d": 0.323,
           "spark": [
-            2.66,
             2.68,
             2.63,
             2.59,
@@ -3645,7 +3387,284 @@
             3.12,
             3.11,
             3.06,
-            3.15
+            3.15,
+            3.48
+          ]
+        },
+        {
+          "instrument": "CIENA CORP",
+          "kind": "equity",
+          "currency": "USD",
+          "ticker": "CIEN",
+          "weight": 3.43,
+          "chg_1": -0.07,
+          "chg_7d": 0.12,
+          "chg_30d": 0.1,
+          "chg_start": -1.92,
+          "peak_weight": 5.67,
+          "first_seen": "2026-05-08",
+          "held_since": "2026-05-08",
+          "days_held": 210,
+          "since_start": true,
+          "perf": {
+            "d1": -4.31,
+            "d7": 9.42,
+            "d30": 3.13
+          },
+          "contrib_30d": 0.107,
+          "spark": [
+            3.25,
+            3.42,
+            3.44,
+            3.43,
+            3.85,
+            3.96,
+            3.9,
+            4.05,
+            3.9,
+            3.88,
+            3.69,
+            3.74,
+            3.63,
+            3.7,
+            3.73,
+            3.85,
+            3.76,
+            3.77,
+            3.82,
+            3.8,
+            3.85,
+            3.72,
+            3.63,
+            3.33,
+            3.38,
+            3.15,
+            3.16,
+            3.25,
+            3.33,
+            3.43,
+            3.48,
+            3.42,
+            3.3,
+            3.37,
+            3.37,
+            3.36,
+            3.27,
+            3.37,
+            3.25,
+            3.32,
+            3.31,
+            3.36,
+            3.55,
+            3.5,
+            3.43
+          ]
+        },
+        {
+          "instrument": "GRAHAM CORP",
+          "kind": "equity",
+          "currency": "USD",
+          "ticker": "GHM",
+          "weight": 3.34,
+          "chg_1": 0.02,
+          "chg_7d": -0.16,
+          "chg_30d": 0.47,
+          "chg_start": 0.68,
+          "peak_weight": 3.74,
+          "first_seen": "2026-05-08",
+          "held_since": "2026-05-08",
+          "days_held": 210,
+          "since_start": true,
+          "perf": {
+            "d1": -1.07,
+            "d7": 6.79,
+            "d30": 17.48
+          },
+          "contrib_30d": 0.584,
+          "spark": [
+            2.76,
+            2.71,
+            2.78,
+            2.76,
+            2.65,
+            2.59,
+            2.59,
+            2.57,
+            2.71,
+            2.6,
+            2.61,
+            2.58,
+            2.58,
+            2.57,
+            2.59,
+            2.52,
+            2.6,
+            2.7,
+            2.69,
+            2.66,
+            2.61,
+            2.64,
+            2.74,
+            2.87,
+            2.88,
+            3.41,
+            3.51,
+            3.7,
+            3.74,
+            3.48,
+            3.52,
+            3.52,
+            3.52,
+            3.44,
+            3.45,
+            3.43,
+            3.38,
+            3.38,
+            3.44,
+            3.51,
+            3.5,
+            3.47,
+            3.49,
+            3.32,
+            3.34
+          ]
+        },
+        {
+          "instrument": "QUANTA SERVICES",
+          "kind": "equity",
+          "currency": "USD",
+          "ticker": "PWR",
+          "weight": 3.27,
+          "chg_1": -0.09,
+          "chg_7d": 0.1,
+          "chg_30d": 0.28,
+          "chg_start": 0.21,
+          "peak_weight": 3.36,
+          "first_seen": "2026-05-08",
+          "held_since": "2026-05-08",
+          "days_held": 210,
+          "since_start": true,
+          "perf": {
+            "d1": -3.33,
+            "d7": 13.27,
+            "d30": 13.3
+          },
+          "contrib_30d": 0.435,
+          "spark": [
+            2.44,
+            2.45,
+            2.44,
+            2.47,
+            2.56,
+            2.55,
+            2.58,
+            2.61,
+            2.75,
+            2.74,
+            2.78,
+            2.77,
+            2.83,
+            2.73,
+            2.67,
+            2.63,
+            2.64,
+            2.64,
+            2.64,
+            2.57,
+            2.64,
+            2.78,
+            2.89,
+            2.99,
+            3.04,
+            2.86,
+            2.88,
+            2.93,
+            2.93,
+            2.89,
+            2.94,
+            3.02,
+            3.08,
+            3.13,
+            3.13,
+            3.09,
+            3.21,
+            3.19,
+            3.3,
+            3.17,
+            3.17,
+            3.13,
+            3.22,
+            3.36,
+            3.27
+          ]
+        },
+        {
+          "instrument": "MOOG INC-CLASS A",
+          "kind": "equity",
+          "currency": "USD",
+          "ticker": "MOG-A",
+          "weight": 3.23,
+          "chg_1": -0.04,
+          "chg_7d": -0.34,
+          "chg_30d": -0.05,
+          "chg_start": 3.23,
+          "peak_weight": 3.66,
+          "first_seen": "2026-08-14",
+          "held_since": "2026-08-14",
+          "days_held": 112,
+          "since_start": false,
+          "perf": {
+            "d1": -3.28,
+            "d7": 1.19,
+            "d30": 4.58
+          },
+          "contrib_30d": 0.148,
+          "spark": [
+            2.76,
+            2.76,
+            2.7,
+            2.63,
+            2.55,
+            2.5,
+            2.61,
+            2.56,
+            2.8,
+            2.84,
+            2.98,
+            3.0,
+            3.15,
+            3.11,
+            3.11,
+            3.07,
+            3.12,
+            3.15,
+            3.2,
+            3.0,
+            2.88,
+            3.03,
+            3.11,
+            3.28,
+            3.19,
+            3.3,
+            3.29,
+            3.22,
+            3.29,
+            3.16,
+            3.18,
+            3.24,
+            3.31,
+            3.27,
+            3.32,
+            3.29,
+            3.66,
+            3.45,
+            3.5,
+            3.58,
+            3.57,
+            3.46,
+            3.2,
+            3.27,
+            3.23
           ]
         },
         {
@@ -3653,24 +3672,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "NVDA",
-          "weight": 3.04,
-          "chg_1": -0.09,
-          "chg_7d": -0.36,
-          "chg_30d": -4.85,
-          "chg_start": -2.53,
+          "weight": 2.93,
+          "chg_1": -0.11,
+          "chg_7d": -0.46,
+          "chg_30d": -4.96,
+          "chg_start": -2.64,
           "peak_weight": 8.29,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -3.0,
-            "d7": 1.78,
-            "d30": -24.79
+            "d1": -8.04,
+            "d7": -7.84,
+            "d30": -30.7
           },
-          "contrib_30d": -0.754,
+          "contrib_30d": -0.899,
           "spark": [
-            7.01,
             7.04,
             6.94,
             6.85,
@@ -3714,7 +3732,8 @@
             3.39,
             3.28,
             3.13,
-            3.04
+            3.04,
+            2.93
           ]
         },
         {
@@ -3722,24 +3741,23 @@
           "kind": "equity",
           "currency": "EUR",
           "ticker": "SOI.PA",
-          "weight": 2.72,
-          "chg_1": 0.0,
-          "chg_7d": 0.2,
-          "chg_30d": -0.51,
-          "chg_start": 2.72,
+          "weight": 2.78,
+          "chg_1": 0.06,
+          "chg_7d": 0.08,
+          "chg_30d": -0.45,
+          "chg_start": 2.78,
           "peak_weight": 3.35,
           "first_seen": "2026-05-26",
           "held_since": "2026-05-26",
-          "days_held": 191,
+          "days_held": 192,
           "since_start": false,
           "perf": {
-            "d1": -0.66,
-            "d7": 15.0,
-            "d30": -16.15
+            "d1": -5.23,
+            "d7": 10.03,
+            "d30": -4.5
           },
-          "contrib_30d": -0.439,
+          "contrib_30d": -0.125,
           "spark": [
-            3.23,
             3.25,
             3.19,
             3.35,
@@ -3783,7 +3801,8 @@
             2.7,
             2.71,
             2.72,
-            2.72
+            2.72,
+            2.78
           ]
         },
         {
@@ -3791,24 +3810,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "AGX",
-          "weight": 2.69,
-          "chg_1": 0.09,
-          "chg_7d": -0.02,
-          "chg_30d": -0.05,
-          "chg_start": -2.1,
+          "weight": 2.59,
+          "chg_1": -0.1,
+          "chg_7d": -0.11,
+          "chg_30d": -0.15,
+          "chg_start": -2.2,
           "peak_weight": 4.87,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 3.56,
-            "d7": 13.05,
-            "d30": -4.18
+            "d1": -0.31,
+            "d7": 7.43,
+            "d30": 8.44
           },
-          "contrib_30d": -0.113,
+          "contrib_30d": 0.218,
           "spark": [
-            2.45,
             2.45,
             2.4,
             2.36,
@@ -3852,7 +3870,8 @@
             2.7,
             2.69,
             2.6,
-            2.69
+            2.69,
+            2.59
           ]
         },
         {
@@ -3860,24 +3879,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "GE",
-          "weight": 2.61,
-          "chg_1": 0.01,
-          "chg_7d": -0.17,
-          "chg_30d": 0.23,
-          "chg_start": 0.79,
+          "weight": 2.55,
+          "chg_1": -0.06,
+          "chg_7d": -0.23,
+          "chg_30d": 0.17,
+          "chg_start": 0.73,
           "peak_weight": 2.78,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 0.34,
-            "d7": 6.68,
-            "d30": 7.09
+            "d1": -0.99,
+            "d7": 3.78,
+            "d30": 2.04
           },
-          "contrib_30d": 0.185,
+          "contrib_30d": 0.052,
           "spark": [
-            1.89,
             1.85,
             1.81,
             1.74,
@@ -3921,7 +3939,8 @@
             2.78,
             2.73,
             2.6,
-            2.61
+            2.61,
+            2.55
           ]
         },
         {
@@ -3929,24 +3948,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "VRT",
-          "weight": 2.49,
-          "chg_1": 0.01,
-          "chg_7d": 0.07,
-          "chg_30d": -0.19,
-          "chg_start": -0.95,
+          "weight": 2.45,
+          "chg_1": -0.04,
+          "chg_7d": 0.04,
+          "chg_30d": -0.23,
+          "chg_start": -0.99,
           "peak_weight": 3.64,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 0.16,
-            "d7": 17.07,
-            "d30": -9.44
+            "d1": -6.99,
+            "d7": 6.97,
+            "d30": -6.95
           },
-          "contrib_30d": -0.235,
+          "contrib_30d": -0.17,
           "spark": [
-            2.34,
             2.27,
             2.26,
             2.26,
@@ -3990,7 +4008,8 @@
             2.41,
             2.39,
             2.48,
-            2.49
+            2.49,
+            2.45
           ]
         },
         {
@@ -3998,24 +4017,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "TER",
-          "weight": 2.36,
-          "chg_1": -0.07,
-          "chg_7d": 0.0,
-          "chg_30d": -0.13,
-          "chg_start": 2.36,
+          "weight": 2.43,
+          "chg_1": 0.07,
+          "chg_7d": 0.08,
+          "chg_30d": -0.06,
+          "chg_start": 2.43,
           "peak_weight": 3.21,
           "first_seen": "2026-08-14",
           "held_since": "2026-08-14",
-          "days_held": 111,
+          "days_held": 112,
           "since_start": false,
           "perf": {
-            "d1": -3.08,
-            "d7": 13.6,
-            "d30": -7.61
+            "d1": -5.66,
+            "d7": 7.86,
+            "d30": -4.12
           },
-          "contrib_30d": -0.18,
+          "contrib_30d": -0.1,
           "spark": [
-            3.04,
             3.02,
             3.05,
             3.21,
@@ -4059,7 +4077,8 @@
             2.35,
             2.38,
             2.43,
-            2.36
+            2.36,
+            2.43
           ]
         },
         {
@@ -4067,24 +4086,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "ONTO",
-          "weight": 2.32,
-          "chg_1": -0.03,
-          "chg_7d": -0.01,
-          "chg_30d": 0.1,
-          "chg_start": 2.32,
+          "weight": 2.36,
+          "chg_1": 0.04,
+          "chg_7d": 0.03,
+          "chg_30d": 0.14,
+          "chg_start": 2.36,
           "peak_weight": 3.03,
           "first_seen": "2026-08-14",
           "held_since": "2026-08-14",
-          "days_held": 111,
+          "days_held": 112,
           "since_start": false,
           "perf": {
-            "d1": -1.55,
-            "d7": 13.1,
-            "d30": 1.73
+            "d1": -5.93,
+            "d7": 7.1,
+            "d30": 3.39
           },
-          "contrib_30d": 0.04,
+          "contrib_30d": 0.08,
           "spark": [
-            2.8,
             2.82,
             2.82,
             2.85,
@@ -4128,7 +4146,8 @@
             2.33,
             2.32,
             2.35,
-            2.32
+            2.32,
+            2.36
           ]
         },
         {
@@ -4136,24 +4155,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "CRDO",
-          "weight": 2.25,
-          "chg_1": -0.08,
-          "chg_7d": -0.17,
-          "chg_30d": -0.47,
-          "chg_start": -0.53,
+          "weight": 2.2,
+          "chg_1": -0.05,
+          "chg_7d": -0.21,
+          "chg_30d": -0.52,
+          "chg_start": -0.58,
           "peak_weight": 4.07,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -3.42,
-            "d7": 5.83,
-            "d30": -19.28
+            "d1": -8.53,
+            "d7": -10.13,
+            "d30": -23.91
           },
-          "contrib_30d": -0.434,
+          "contrib_30d": -0.526,
           "spark": [
-            2.95,
             2.98,
             3.14,
             3.18,
@@ -4197,7 +4215,8 @@
             2.41,
             2.51,
             2.33,
-            2.25
+            2.25,
+            2.2
           ]
         },
         {
@@ -4206,23 +4225,22 @@
           "currency": "USD",
           "ticker": "ESLT",
           "weight": 2.1,
-          "chg_1": 0.02,
-          "chg_7d": -0.11,
+          "chg_1": 0.0,
+          "chg_7d": -0.1,
           "chg_30d": -0.02,
           "chg_start": 0.18,
           "peak_weight": 2.24,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 0.81,
-            "d7": 8.31,
-            "d30": -3.43
+            "d1": -0.22,
+            "d7": 6.93,
+            "d30": 4.19
           },
-          "contrib_30d": -0.072,
+          "contrib_30d": 0.088,
           "spark": [
-            1.59,
             1.54,
             1.53,
             1.49,
@@ -4266,6 +4284,7 @@
             2.2,
             2.19,
             2.08,
+            2.1,
             2.1
           ]
         },
@@ -4274,24 +4293,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "GEV",
-          "weight": 2.02,
-          "chg_1": 0.05,
+          "weight": 2.01,
+          "chg_1": -0.01,
           "chg_7d": 0.02,
-          "chg_30d": -0.05,
-          "chg_start": -0.1,
+          "chg_30d": -0.06,
+          "chg_start": -0.11,
           "peak_weight": 2.21,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 2.06,
-            "d7": 14.58,
-            "d30": -4.98
+            "d1": -6.4,
+            "d7": 7.11,
+            "d30": -5.44
           },
-          "contrib_30d": -0.101,
+          "contrib_30d": -0.109,
           "spark": [
-            1.82,
             1.8,
             1.82,
             1.78,
@@ -4335,7 +4353,8 @@
             1.99,
             1.97,
             1.97,
-            2.02
+            2.02,
+            2.01
           ]
         },
         {
@@ -4343,24 +4362,23 @@
           "kind": "equity",
           "currency": "EUR",
           "ticker": "AIXA.DE",
-          "weight": 1.74,
-          "chg_1": 0.01,
-          "chg_7d": -0.03,
-          "chg_30d": -0.31,
-          "chg_start": 1.74,
+          "weight": 1.73,
+          "chg_1": -0.01,
+          "chg_7d": -0.08,
+          "chg_30d": -0.32,
+          "chg_start": 1.73,
           "peak_weight": 2.99,
           "first_seen": "2026-05-25",
           "held_since": "2026-05-25",
-          "days_held": 192,
+          "days_held": 193,
           "since_start": false,
           "perf": {
-            "d1": 0.42,
-            "d7": 10.68,
-            "d30": -15.84
+            "d1": -2.81,
+            "d7": 6.66,
+            "d30": -10.6
           },
-          "contrib_30d": -0.276,
+          "contrib_30d": -0.183,
           "spark": [
-            1.78,
             1.85,
             1.74,
             1.82,
@@ -4404,7 +4422,8 @@
             1.81,
             1.79,
             1.73,
-            1.74
+            1.74,
+            1.73
           ]
         },
         {
@@ -4412,24 +4431,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "HWM",
-          "weight": 1.61,
-          "chg_1": 0.03,
-          "chg_7d": -0.08,
-          "chg_30d": 0.15,
-          "chg_start": 0.02,
+          "weight": 1.59,
+          "chg_1": -0.02,
+          "chg_7d": -0.1,
+          "chg_30d": 0.13,
+          "chg_start": 0.0,
           "peak_weight": 1.77,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 1.22,
-            "d7": 7.99,
-            "d30": 7.09
+            "d1": -1.19,
+            "d7": 5.15,
+            "d30": 7.12
           },
-          "contrib_30d": 0.114,
+          "contrib_30d": 0.113,
           "spark": [
-            1.25,
             1.23,
             1.21,
             1.19,
@@ -4473,7 +4491,8 @@
             1.69,
             1.67,
             1.58,
-            1.61
+            1.61,
+            1.59
           ]
         },
         {
@@ -4481,24 +4500,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "CRS",
-          "weight": 1.38,
-          "chg_1": 0.04,
-          "chg_7d": 0.02,
-          "chg_30d": 0.07,
-          "chg_start": -0.32,
+          "weight": 1.45,
+          "chg_1": 0.07,
+          "chg_7d": 0.09,
+          "chg_30d": 0.14,
+          "chg_start": -0.25,
           "peak_weight": 2.27,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 2.83,
-            "d7": 14.88,
-            "d30": 2.18
+            "d1": -4.54,
+            "d7": 16.33,
+            "d30": 5.19
           },
-          "contrib_30d": 0.03,
+          "contrib_30d": 0.075,
           "spark": [
-            1.4,
             1.39,
             1.33,
             1.31,
@@ -4542,7 +4560,8 @@
             1.36,
             1.33,
             1.34,
-            1.38
+            1.38,
+            1.45
           ]
         },
         {
@@ -4550,24 +4569,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "LASR",
-          "weight": 1.36,
-          "chg_1": -0.02,
-          "chg_7d": 0.05,
-          "chg_30d": 0.19,
-          "chg_start": -0.48,
+          "weight": 1.41,
+          "chg_1": 0.05,
+          "chg_7d": 0.1,
+          "chg_30d": 0.24,
+          "chg_start": -0.43,
           "peak_weight": 2.24,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -1.2,
-            "d7": 18.18,
-            "d30": 13.2
+            "d1": -4.64,
+            "d7": 11.25,
+            "d30": 24.1
           },
-          "contrib_30d": 0.179,
+          "contrib_30d": 0.34,
           "spark": [
-            1.01,
             1.01,
             1.01,
             1.0,
@@ -4611,145 +4629,8 @@
             1.31,
             1.35,
             1.38,
-            1.36
-          ]
-        },
-        {
-          "instrument": "ADV ENERGY INDS",
-          "kind": "equity",
-          "currency": "USD",
-          "ticker": "AEIS",
-          "weight": 1.35,
-          "chg_1": -0.03,
-          "chg_7d": 0.02,
-          "chg_30d": 0.09,
-          "chg_start": -2.17,
-          "peak_weight": 3.53,
-          "first_seen": "2026-05-08",
-          "held_since": "2026-05-08",
-          "days_held": 209,
-          "since_start": true,
-          "perf": {
-            "d1": -2.43,
-            "d7": 15.39,
-            "d30": 4.74
-          },
-          "contrib_30d": 0.064,
-          "spark": [
-            1.29,
-            1.29,
-            1.31,
-            1.32,
-            1.29,
-            1.3,
-            1.28,
-            1.29,
-            1.28,
-            1.33,
-            1.32,
-            1.32,
-            1.3,
-            1.28,
-            1.28,
-            1.29,
-            1.3,
-            1.25,
-            1.26,
-            1.24,
-            1.25,
-            1.27,
-            1.26,
-            1.24,
-            1.26,
-            1.33,
-            1.25,
-            1.26,
-            1.31,
-            1.34,
-            1.32,
-            1.34,
-            1.32,
-            1.33,
-            1.32,
-            1.34,
-            1.34,
-            1.31,
-            1.35,
-            1.34,
-            1.33,
-            1.33,
-            1.34,
-            1.38,
-            1.35
-          ]
-        },
-        {
-          "instrument": "INTERACTIVE BROK",
-          "kind": "equity",
-          "currency": "USD",
-          "ticker": "IBKR",
-          "weight": 1.35,
-          "chg_1": 0.01,
-          "chg_7d": -0.15,
-          "chg_30d": 0.06,
-          "chg_start": 0.13,
-          "peak_weight": 1.5,
-          "first_seen": "2026-05-08",
-          "held_since": "2026-05-08",
-          "days_held": 209,
-          "since_start": true,
-          "perf": {
-            "d1": 0.8,
-            "d7": 2.7,
-            "d30": 2.57
-          },
-          "contrib_30d": 0.035,
-          "spark": [
-            1.17,
-            1.16,
-            1.13,
-            1.14,
-            1.15,
-            1.15,
-            1.14,
-            1.16,
-            1.16,
-            1.24,
-            1.24,
-            1.27,
-            1.32,
-            1.32,
-            1.28,
-            1.32,
-            1.33,
-            1.41,
-            1.39,
-            1.34,
-            1.31,
-            1.3,
-            1.28,
-            1.28,
-            1.29,
-            1.28,
-            1.46,
-            1.44,
-            1.37,
-            1.39,
-            1.4,
-            1.41,
-            1.46,
-            1.47,
-            1.43,
-            1.41,
-            1.42,
-            1.46,
-            1.43,
-            1.49,
-            1.5,
-            1.49,
-            1.5,
-            1.34,
-            1.35
+            1.36,
+            1.41
           ]
         },
         {
@@ -4757,24 +4638,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "NBIS",
-          "weight": 1.29,
-          "chg_1": -0.02,
-          "chg_7d": 0.07,
-          "chg_30d": -0.46,
-          "chg_start": -0.64,
+          "weight": 1.41,
+          "chg_1": 0.12,
+          "chg_7d": 0.19,
+          "chg_30d": -0.34,
+          "chg_start": -0.52,
           "peak_weight": 2.64,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -1.27,
-            "d7": 20.39,
-            "d30": -27.63
+            "d1": -11.58,
+            "d7": 13.51,
+            "d30": -28.24
           },
-          "contrib_30d": -0.356,
+          "contrib_30d": -0.398,
           "spark": [
-            2.32,
             2.3,
             2.21,
             2.25,
@@ -4818,7 +4698,146 @@
             1.22,
             1.23,
             1.31,
-            1.29
+            1.29,
+            1.41
+          ]
+        },
+        {
+          "instrument": "ADV ENERGY INDS",
+          "kind": "equity",
+          "currency": "USD",
+          "ticker": "AEIS",
+          "weight": 1.36,
+          "chg_1": 0.01,
+          "chg_7d": 0.03,
+          "chg_30d": 0.1,
+          "chg_start": -2.16,
+          "peak_weight": 3.53,
+          "first_seen": "2026-05-08",
+          "held_since": "2026-05-08",
+          "days_held": 210,
+          "since_start": true,
+          "perf": {
+            "d1": -5.93,
+            "d7": 7.35,
+            "d30": 5.1
+          },
+          "contrib_30d": 0.069,
+          "spark": [
+            1.29,
+            1.31,
+            1.32,
+            1.29,
+            1.3,
+            1.28,
+            1.29,
+            1.28,
+            1.33,
+            1.32,
+            1.32,
+            1.3,
+            1.28,
+            1.28,
+            1.29,
+            1.3,
+            1.25,
+            1.26,
+            1.24,
+            1.25,
+            1.27,
+            1.26,
+            1.24,
+            1.26,
+            1.33,
+            1.25,
+            1.26,
+            1.31,
+            1.34,
+            1.32,
+            1.34,
+            1.32,
+            1.33,
+            1.32,
+            1.34,
+            1.34,
+            1.31,
+            1.35,
+            1.34,
+            1.33,
+            1.33,
+            1.34,
+            1.38,
+            1.35,
+            1.36
+          ]
+        },
+        {
+          "instrument": "INTERACTIVE BROK",
+          "kind": "equity",
+          "currency": "USD",
+          "ticker": "IBKR",
+          "weight": 1.32,
+          "chg_1": -0.03,
+          "chg_7d": -0.17,
+          "chg_30d": 0.03,
+          "chg_start": 0.1,
+          "peak_weight": 1.5,
+          "first_seen": "2026-05-08",
+          "held_since": "2026-05-08",
+          "days_held": 210,
+          "since_start": true,
+          "perf": {
+            "d1": -1.97,
+            "d7": -3.14,
+            "d30": -2.7
+          },
+          "contrib_30d": -0.036,
+          "spark": [
+            1.16,
+            1.13,
+            1.14,
+            1.15,
+            1.15,
+            1.14,
+            1.16,
+            1.16,
+            1.24,
+            1.24,
+            1.27,
+            1.32,
+            1.32,
+            1.28,
+            1.32,
+            1.33,
+            1.41,
+            1.39,
+            1.34,
+            1.31,
+            1.3,
+            1.28,
+            1.28,
+            1.29,
+            1.28,
+            1.46,
+            1.44,
+            1.37,
+            1.39,
+            1.4,
+            1.41,
+            1.46,
+            1.47,
+            1.43,
+            1.41,
+            1.42,
+            1.46,
+            1.43,
+            1.49,
+            1.5,
+            1.49,
+            1.5,
+            1.34,
+            1.35,
+            1.32
           ]
         },
         {
@@ -4826,24 +4845,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "TTMI",
-          "weight": 1.21,
+          "weight": 1.2,
           "chg_1": -0.01,
-          "chg_7d": 0.11,
-          "chg_30d": -0.04,
-          "chg_start": 1.21,
+          "chg_7d": 0.1,
+          "chg_30d": -0.05,
+          "chg_start": 1.2,
           "peak_weight": 2.63,
           "first_seen": "2026-05-25",
           "held_since": "2026-05-25",
-          "days_held": 192,
+          "days_held": 193,
           "since_start": false,
           "perf": {
-            "d1": -1.33,
-            "d7": 23.95,
-            "d30": -5.85
+            "d1": -9.92,
+            "d7": 4.8,
+            "d30": -9.8
           },
-          "contrib_30d": -0.071,
+          "contrib_30d": -0.118,
           "spark": [
-            1.58,
             1.58,
             1.59,
             1.61,
@@ -4887,7 +4905,8 @@
             1.1,
             1.15,
             1.22,
-            1.21
+            1.21,
+            1.2
           ]
         },
         {
@@ -4895,24 +4914,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "SNOW",
-          "weight": 1.12,
-          "chg_1": 0.0,
-          "chg_7d": -0.02,
-          "chg_30d": 0.06,
-          "chg_start": 1.12,
+          "weight": 1.04,
+          "chg_1": -0.08,
+          "chg_7d": -0.1,
+          "chg_30d": -0.02,
+          "chg_start": 1.04,
           "peak_weight": 1.2,
           "first_seen": "2026-08-14",
           "held_since": "2026-08-14",
-          "days_held": 111,
+          "days_held": 112,
           "since_start": false,
           "perf": {
-            "d1": -0.32,
-            "d7": 11.59,
-            "d30": 2.78
+            "d1": 3.93,
+            "d7": 6.69,
+            "d30": 1.43
           },
-          "contrib_30d": 0.031,
+          "contrib_30d": 0.015,
           "spark": [
-            0.95,
             0.98,
             0.96,
             0.93,
@@ -4956,7 +4974,8 @@
             1.14,
             1.13,
             1.12,
-            1.12
+            1.12,
+            1.04
           ]
         },
         {
@@ -4964,20 +4983,19 @@
           "kind": "cash",
           "currency": "ZAR",
           "ticker": null,
-          "weight": 0.44,
-          "chg_1": 0.0,
-          "chg_7d": -0.07,
-          "chg_30d": -0.08,
-          "chg_start": -0.07,
+          "weight": 0.43,
+          "chg_1": -0.01,
+          "chg_7d": -0.08,
+          "chg_30d": -0.09,
+          "chg_start": -0.08,
           "peak_weight": 3.0,
           "first_seen": "2026-05-08",
           "held_since": "2026-10-15",
-          "days_held": 49,
+          "days_held": 50,
           "since_start": false,
           "perf": null,
           "contrib_30d": null,
           "spark": [
-            0.43,
             0.43,
             0.41,
             0.39,
@@ -5021,7 +5039,8 @@
             0.51,
             0.49,
             0.44,
-            0.44
+            0.44,
+            0.43
           ]
         },
         {
@@ -5029,24 +5048,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "PNG.V",
-          "weight": 0.28,
-          "chg_1": -0.02,
-          "chg_7d": 0.01,
-          "chg_30d": -0.05,
-          "chg_start": -0.27,
+          "weight": 0.27,
+          "chg_1": -0.01,
+          "chg_7d": 0.0,
+          "chg_30d": -0.06,
+          "chg_start": -0.28,
           "peak_weight": 0.6,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -7.62,
-            "d7": 17.1,
-            "d30": -14.86
+            "d1": -2.24,
+            "d7": 5.52,
+            "d30": -14.04
           },
-          "contrib_30d": -0.042,
+          "contrib_30d": -0.038,
           "spark": [
-            0.29,
             0.3,
             0.29,
             0.27,
@@ -5090,55 +5108,56 @@
             0.27,
             0.27,
             0.3,
-            0.28
+            0.28,
+            0.27
           ]
         }
       ],
       "attribution": {
-        "covered_weight": 88.59,
-        "implied_30d_pct": 0.369,
+        "covered_weight": 88.89,
+        "implied_30d_pct": 2.416,
         "top_contributors": [
           {
             "instrument": "COHERENT CORP",
-            "contrib": 1.518
-          },
-          {
-            "instrument": "BLOOM ENERGY C-A",
-            "contrib": 0.668
-          },
-          {
-            "instrument": "ATI INC",
-            "contrib": 0.527
+            "contrib": 1.454
           },
           {
             "instrument": "GRAHAM CORP",
-            "contrib": 0.429
+            "contrib": 0.584
           },
           {
-            "instrument": "MONOLITHIC POWER",
-            "contrib": 0.426
+            "instrument": "ATI INC",
+            "contrib": 0.497
+          },
+          {
+            "instrument": "COMFORT SYSTEMS",
+            "contrib": 0.477
+          },
+          {
+            "instrument": "QUANTA SERVICES",
+            "contrib": 0.435
           }
         ],
         "top_detractors": [
           {
-            "instrument": "LUMENTUM HOL",
-            "contrib": -0.974
-          },
-          {
             "instrument": "NVIDIA CORP",
-            "contrib": -0.754
-          },
-          {
-            "instrument": "SOITEC Designs",
-            "contrib": -0.439
+            "contrib": -0.899
           },
           {
             "instrument": "CREDO TECHNOLOGY GROUP HOLDI",
-            "contrib": -0.434
+            "contrib": -0.526
+          },
+          {
+            "instrument": "LUMENTUM HOL",
+            "contrib": -0.447
           },
           {
             "instrument": "NEBIUS GROUP NV",
-            "contrib": -0.356
+            "contrib": -0.398
+          },
+          {
+            "instrument": "FORMFACTOR INC",
+            "contrib": -0.237
           }
         ]
       },
@@ -5285,7 +5304,8 @@
           "2026-11-27",
           "2026-11-30",
           "2026-12-02",
-          "2026-12-03"
+          "2026-12-03",
+          "2026-12-04"
         ],
         "series": [
           {
@@ -5432,7 +5452,8 @@
               6.32,
               6.56,
               6.77,
-              6.87
+              6.87,
+              6.97
             ]
           },
           {
@@ -5579,7 +5600,8 @@
               5.59,
               5.52,
               5.47,
-              5.57
+              5.57,
+              5.46
             ]
           },
           {
@@ -5726,7 +5748,8 @@
               4.27,
               4.68,
               5.09,
-              5.0
+              5.0,
+              5.04
             ]
           },
           {
@@ -5873,7 +5896,8 @@
               4.69,
               4.64,
               4.67,
-              4.64
+              4.64,
+              4.82
             ]
           },
           {
@@ -6020,7 +6044,8 @@
               3.41,
               3.5,
               4.46,
-              4.44
+              4.44,
+              4.35
             ]
           },
           {
@@ -6167,7 +6192,8 @@
               4.1,
               4.18,
               4.31,
-              4.15
+              4.15,
+              4.3
             ]
           },
           {
@@ -6314,7 +6340,156 @@
               4.07,
               4.04,
               3.97,
-              4.03
+              4.03,
+              4.02
+            ]
+          },
+          {
+            "instrument": "CROWDSTRIKE HO-A",
+            "weights": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              2.23,
+              2.12,
+              2.03,
+              2.13,
+              2.1,
+              2.0,
+              2.03,
+              2.08,
+              1.99,
+              2.01,
+              2.38,
+              2.38,
+              2.51,
+              2.41,
+              2.28,
+              2.38,
+              2.3,
+              2.24,
+              2.16,
+              2.15,
+              2.22,
+              2.16,
+              2.62,
+              2.71,
+              2.62,
+              2.64,
+              2.49,
+              2.56,
+              2.55,
+              2.69,
+              2.57,
+              2.69,
+              2.66,
+              2.68,
+              2.63,
+              2.59,
+              2.63,
+              2.64,
+              2.57,
+              2.64,
+              2.71,
+              2.77,
+              2.77,
+              2.8,
+              2.8,
+              2.71,
+              2.68,
+              2.71,
+              2.79,
+              3.03,
+              3.32,
+              3.26,
+              3.18,
+              3.09,
+              3.04,
+              3.1,
+              3.1,
+              3.02,
+              3.24,
+              3.08,
+              3.01,
+              3.02,
+              2.9,
+              2.97,
+              3.02,
+              3.13,
+              3.06,
+              3.27,
+              3.41,
+              3.51,
+              2.91,
+              3.14,
+              3.13,
+              3.12,
+              3.11,
+              3.06,
+              3.15,
+              3.48
             ]
           },
           {
@@ -6461,154 +6636,8 @@
               3.31,
               3.36,
               3.55,
-              3.5
-            ]
-          },
-          {
-            "instrument": "QUANTA SERVICES",
-            "weights": [
-              3.06,
-              3.0,
-              2.99,
-              2.99,
-              2.97,
-              2.98,
-              3.04,
-              3.0,
-              2.98,
-              2.84,
-              2.87,
-              2.81,
-              2.82,
-              2.81,
-              2.8,
-              2.75,
-              2.67,
-              2.55,
-              2.62,
-              2.65,
-              2.75,
-              2.71,
-              2.76,
-              2.67,
-              2.64,
-              2.68,
-              2.63,
-              2.61,
-              2.49,
-              2.49,
-              2.55,
-              2.56,
-              2.52,
-              2.54,
-              2.57,
-              2.51,
-              2.52,
-              2.58,
-              2.52,
-              2.49,
-              2.57,
-              2.59,
-              2.5,
-              2.5,
-              2.54,
-              2.54,
-              2.55,
-              2.61,
-              2.61,
-              2.6,
-              2.49,
-              2.51,
-              2.54,
-              2.49,
-              2.52,
-              2.52,
-              2.55,
-              2.74,
-              2.73,
-              2.69,
-              2.62,
-              2.6,
-              2.55,
-              2.57,
-              2.49,
-              2.5,
-              2.52,
-              2.58,
-              2.62,
-              2.65,
-              2.61,
-              2.53,
-              2.53,
-              2.44,
-              2.46,
-              2.44,
-              2.47,
-              2.48,
-              2.57,
-              2.58,
-              2.58,
-              2.53,
-              2.47,
-              2.46,
-              2.44,
-              2.47,
-              2.55,
-              2.6,
-              2.57,
-              2.53,
-              2.49,
-              2.51,
-              2.48,
-              2.46,
-              2.44,
-              2.48,
-              2.51,
-              2.48,
-              2.44,
-              2.45,
-              2.44,
-              2.47,
-              2.56,
-              2.55,
-              2.58,
-              2.61,
-              2.75,
-              2.74,
-              2.78,
-              2.77,
-              2.83,
-              2.73,
-              2.67,
-              2.63,
-              2.64,
-              2.64,
-              2.64,
-              2.57,
-              2.64,
-              2.78,
-              2.89,
-              2.99,
-              3.04,
-              2.86,
-              2.88,
-              2.93,
-              2.93,
-              2.89,
-              2.94,
-              3.02,
-              3.08,
-              3.13,
-              3.13,
-              3.09,
-              3.21,
-              3.19,
-              3.3,
-              3.17,
-              3.17,
-              3.13,
-              3.22,
-              3.36
+              3.5,
+              3.43
             ]
           },
           {
@@ -6755,7 +6784,8 @@
               3.5,
               3.47,
               3.49,
-              3.32
+              3.32,
+              3.34
             ]
           }
         ]
@@ -6889,72 +6919,72 @@
       "name": "EasyETFs AI World Actively Managed ETF",
       "instrument_page": "https://etfs.easyequities.co.za/easyetf-instrument-page/easyai",
       "market_ticker": "EASYAI.JO",
-      "snapshot_date": "2026-12-03",
-      "snapshots": 142,
+      "snapshot_date": "2026-12-04",
+      "snapshots": 143,
       "nav": {
-        "value_zac": 7624.09,
-        "nav_date": "2026-12-03",
+        "value_zac": 7787.18,
+        "nav_date": "2026-12-04",
         "source_url": "estimate:pcf-weights+yfinance-closes",
-        "captured_at_utc": "2026-12-03T11:36:47Z",
+        "captured_at_utc": "2026-12-04T17:59:23Z",
         "nav_type": "estimated"
       },
       "market": {
         "ticker": "EASYAI.JO",
-        "value_zac": 7545.0,
+        "value_zac": 7279.0,
         "source": "yfinance",
-        "price_at_utc": "2026-12-02T22:00:00Z",
-        "captured_at_utc": "2026-12-03T11:36:51Z"
+        "price_at_utc": "2026-12-03T22:00:00Z",
+        "captured_at_utc": "2026-12-04T17:59:28Z"
       },
       "gap": {
         "status": "discount",
-        "difference_zac": -79.09000000000015,
-        "difference_pct": -1.0373697057616074,
+        "difference_zac": -508.1800000000003,
+        "difference_pct": -6.525854031883176,
         "label": "estimated premium/discount to NAV"
       },
       "nav_returns": {
-        "d1": -0.438,
-        "d7": 12.633,
-        "d30": 1.074,
-        "d90": -11.206,
+        "d1": 2.139,
+        "d7": 14.935,
+        "d30": 3.236,
+        "d90": -9.307,
         "ytd": null,
-        "since_start": -28.698
+        "since_start": -27.173
       },
       "market_returns": {
-        "d1": 4.141,
-        "d7": 10.94,
-        "d30": -5.214,
-        "d90": -14.174,
+        "d1": -3.526,
+        "d7": 8.174,
+        "d30": -8.555,
+        "d90": -17.199,
         "ytd": null,
-        "since_start": -30.742
+        "since_start": -33.183
       },
       "risk": {
-        "vol_ann_pct": 64.7,
+        "vol_ann_pct": 64.54,
         "max_drawdown_pct": -46.61,
         "max_drawdown_date": "2026-11-06",
-        "current_drawdown_pct": -35.69,
+        "current_drawdown_pct": -34.31,
         "best_day_pct": 11.55,
         "best_day_date": "2026-11-24",
         "worst_day_pct": -19.74,
         "worst_day_date": "2026-11-06",
-        "up_days_pct": 52.8,
-        "observations": 142,
+        "up_days_pct": 53.1,
+        "observations": 143,
         "high": 11855.23,
         "high_date": "2026-06-22",
         "low": 6329.29,
         "low_date": "2026-11-06",
-        "range_position_pct": 23.4
+        "range_position_pct": 26.4
       },
       "premium": {
-        "current_pct": -1.037,
-        "mean_pct": 0.569,
-        "median_pct": 0.818,
+        "current_pct": -6.526,
+        "mean_pct": 0.517,
+        "median_pct": 0.8,
         "max_pct": 8.227,
         "min_pct": -15.258,
-        "pct_days_premium": 60.0,
-        "pct_days_discount": 34.8,
-        "zscore": -0.55,
-        "percentile": 24.0,
-        "observations": 135
+        "pct_days_premium": 59.6,
+        "pct_days_discount": 35.3,
+        "zscore": -2.37,
+        "percentile": 2.0,
+        "observations": 136
       },
       "series": {
         "nav": [
@@ -7529,6 +7559,10 @@
           [
             "2026-12-03",
             7624.09
+          ],
+          [
+            "2026-12-04",
+            7787.18
           ]
         ],
         "market": [
@@ -8083,6 +8117,10 @@
           [
             "2026-12-02",
             7545.0
+          ],
+          [
+            "2026-12-03",
+            7279.0
           ]
         ],
         "premium": [
@@ -8625,26 +8663,30 @@
           [
             "2026-12-03",
             -1.037
+          ],
+          [
+            "2026-12-04",
+            -6.526
           ]
         ]
       },
       "concentration": {
         "positions": 28,
-        "total_weight": 99.85,
-        "cash_pct": 18.21,
-        "top1_pct": 6.94,
-        "top5_pct": 27.24,
-        "top10_pct": 45.34,
-        "hhi": 0.0448,
-        "effective_n": 22.3,
+        "total_weight": 99.78,
+        "cash_pct": 17.7,
+        "top1_pct": 7.06,
+        "top5_pct": 27.22,
+        "top10_pct": 45.33,
+        "hhi": 0.0447,
+        "effective_n": 22.4,
         "currency": {
-          "USD": 97.03,
+          "USD": 96.97,
           "EUR": 2.41,
-          "ZAR": 0.41
+          "ZAR": 0.4
         },
         "kind": {
-          "equity": 81.64,
-          "cash": 18.21
+          "equity": 82.08,
+          "cash": 17.7
         }
       },
       "snapshot_stats": [
@@ -9641,6 +9683,13 @@
           "cash_pct": 18.21,
           "top10_pct": 45.34,
           "positions": 28
+        },
+        {
+          "date": "2026-12-04",
+          "turnover_pct": 1.07,
+          "cash_pct": 17.7,
+          "top10_pct": 45.33,
+          "positions": 28
         }
       ],
       "holdings": [
@@ -9649,20 +9698,19 @@
           "kind": "cash",
           "currency": "USD",
           "ticker": null,
-          "weight": 17.8,
-          "chg_1": 0.2,
-          "chg_7d": -2.4,
-          "chg_30d": 10.45,
-          "chg_start": 17.8,
+          "weight": 17.3,
+          "chg_1": -0.5,
+          "chg_7d": -2.9,
+          "chg_30d": 9.95,
+          "chg_start": 17.3,
           "peak_weight": 20.7,
           "first_seen": "2026-05-18",
           "held_since": "2026-05-26",
-          "days_held": 191,
+          "days_held": 192,
           "since_start": false,
           "perf": null,
           "contrib_30d": null,
           "spark": [
-            4.18,
             4.17,
             4.06,
             3.95,
@@ -9706,7 +9754,8 @@
             20.2,
             19.3,
             17.6,
-            17.8
+            17.8,
+            17.3
           ]
         },
         {
@@ -9714,24 +9763,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "LITE",
-          "weight": 6.94,
-          "chg_1": 0.13,
-          "chg_7d": 0.54,
-          "chg_30d": -0.93,
-          "chg_start": -1.68,
+          "weight": 7.06,
+          "chg_1": 0.12,
+          "chg_7d": 0.67,
+          "chg_30d": -0.81,
+          "chg_start": -1.56,
           "peak_weight": 9.48,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 1.2,
-            "d7": 23.24,
-            "d30": -14.18
+            "d1": -4.26,
+            "d7": 13.97,
+            "d30": -6.42
           },
-          "contrib_30d": -0.984,
+          "contrib_30d": -0.453,
           "spark": [
-            8.54,
             8.5,
             8.88,
             8.98,
@@ -9775,7 +9823,8 @@
             6.39,
             6.62,
             6.81,
-            6.94
+            6.94,
+            7.06
           ]
         },
         {
@@ -9783,24 +9832,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "FIX",
-          "weight": 6.12,
-          "chg_1": 0.15,
-          "chg_7d": -0.03,
-          "chg_30d": 0.37,
-          "chg_start": -1.69,
+          "weight": 6.01,
+          "chg_1": -0.11,
+          "chg_7d": -0.14,
+          "chg_30d": 0.26,
+          "chg_start": -1.8,
           "peak_weight": 7.81,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 1.75,
-            "d7": 13.09,
-            "d30": 3.7
+            "d1": -5.2,
+            "d7": 5.05,
+            "d30": 8.73
           },
-          "contrib_30d": 0.227,
+          "contrib_30d": 0.525,
           "spark": [
-            6.08,
             6.03,
             5.96,
             5.95,
@@ -9844,7 +9892,8 @@
             6.15,
             6.05,
             5.97,
-            6.12
+            6.12,
+            6.01
           ]
         },
         {
@@ -9852,24 +9901,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "BE",
-          "weight": 4.95,
-          "chg_1": 0.01,
-          "chg_7d": 1.14,
-          "chg_30d": 0.77,
-          "chg_start": -0.92,
+          "weight": 4.86,
+          "chg_1": -0.09,
+          "chg_7d": 1.06,
+          "chg_30d": 0.68,
+          "chg_start": -1.01,
           "peak_weight": 6.66,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -0.63,
-            "d7": 47.68,
-            "d30": 15.05
+            "d1": -3.75,
+            "d7": 34.14,
+            "d30": 9.12
           },
-          "contrib_30d": 0.745,
+          "contrib_30d": 0.443,
           "spark": [
-            4.74,
             4.49,
             4.37,
             4.44,
@@ -9913,7 +9961,8 @@
             3.8,
             3.89,
             4.94,
-            4.95
+            4.95,
+            4.86
           ]
         },
         {
@@ -9921,24 +9970,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "COHR",
-          "weight": 4.73,
-          "chg_1": -0.06,
-          "chg_7d": 0.68,
-          "chg_30d": 1.2,
-          "chg_start": 0.0,
+          "weight": 4.78,
+          "chg_1": 0.05,
+          "chg_7d": 0.73,
+          "chg_30d": 1.25,
+          "chg_start": 0.05,
           "peak_weight": 5.6,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -1.96,
-            "d7": 32.85,
-            "d30": 30.35
+            "d1": -6.92,
+            "d7": 12.32,
+            "d30": 28.84
           },
-          "contrib_30d": 1.436,
+          "contrib_30d": 1.379,
           "spark": [
-            3.94,
             3.87,
             4.16,
             4.28,
@@ -9982,7 +10030,8 @@
             4.05,
             4.43,
             4.79,
-            4.73
+            4.73,
+            4.78
           ]
         },
         {
@@ -9990,24 +10039,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "GEV",
-          "weight": 4.5,
-          "chg_1": 0.12,
-          "chg_7d": 0.03,
-          "chg_30d": -0.11,
-          "chg_start": -0.2,
+          "weight": 4.51,
+          "chg_1": 0.01,
+          "chg_7d": 0.05,
+          "chg_30d": -0.1,
+          "chg_start": -0.19,
           "peak_weight": 4.88,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 2.06,
-            "d7": 14.58,
-            "d30": -4.98
+            "d1": -6.4,
+            "d7": 7.11,
+            "d30": -5.44
           },
-          "contrib_30d": -0.224,
+          "contrib_30d": -0.245,
           "spark": [
-            3.93,
             3.87,
             3.9,
             3.8,
@@ -10051,7 +10099,8 @@
             4.46,
             4.4,
             4.38,
-            4.5
+            4.5,
+            4.51
           ]
         },
         {
@@ -10059,24 +10108,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "FORM",
-          "weight": 4.32,
-          "chg_1": 0.0,
-          "chg_7d": -0.05,
-          "chg_30d": -0.19,
-          "chg_start": -1.22,
+          "weight": 4.49,
+          "chg_1": 0.17,
+          "chg_7d": 0.13,
+          "chg_30d": -0.02,
+          "chg_start": -1.05,
           "peak_weight": 5.88,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -0.84,
-            "d7": 12.32,
-            "d30": -6.94
+            "d1": -6.45,
+            "d7": 8.94,
+            "d30": -4.93
           },
-          "contrib_30d": -0.3,
+          "contrib_30d": -0.221,
           "spark": [
-            5.37,
             5.88,
             5.67,
             5.55,
@@ -10120,7 +10168,8 @@
             4.36,
             4.31,
             4.32,
-            4.32
+            4.32,
+            4.49
           ]
         },
         {
@@ -10128,24 +10177,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "PWR",
-          "weight": 3.67,
-          "chg_1": 0.18,
-          "chg_7d": 0.2,
-          "chg_30d": 0.41,
-          "chg_start": 0.36,
+          "weight": 3.58,
+          "chg_1": -0.09,
+          "chg_7d": 0.12,
+          "chg_30d": 0.32,
+          "chg_start": 0.27,
           "peak_weight": 3.67,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 4.19,
-            "d7": 20.21,
-            "d30": 9.43
+            "d1": -3.33,
+            "d7": 13.27,
+            "d30": 13.3
           },
-          "contrib_30d": 0.346,
+          "contrib_30d": 0.476,
           "spark": [
-            2.61,
             2.56,
             2.57,
             2.55,
@@ -10189,7 +10237,8 @@
             3.46,
             3.41,
             3.49,
-            3.67
+            3.67,
+            3.58
           ]
         },
         {
@@ -10198,23 +10247,22 @@
           "currency": "USD",
           "ticker": "ON",
           "weight": 3.45,
-          "chg_1": -0.1,
-          "chg_7d": -0.06,
+          "chg_1": 0.0,
+          "chg_7d": -0.05,
           "chg_30d": 0.08,
           "chg_start": 3.45,
           "peak_weight": 3.59,
           "first_seen": "2026-05-25",
           "held_since": "2026-05-25",
-          "days_held": 192,
+          "days_held": 193,
           "since_start": false,
           "perf": {
-            "d1": -3.67,
-            "d7": 11.65,
-            "d30": -0.5
+            "d1": -4.21,
+            "d7": 3.47,
+            "d30": -3.79
           },
-          "contrib_30d": -0.017,
+          "contrib_30d": -0.131,
           "spark": [
-            2.78,
             2.81,
             2.84,
             2.93,
@@ -10258,6 +10306,7 @@
             3.5,
             3.56,
             3.55,
+            3.45,
             3.45
           ]
         },
@@ -10266,24 +10315,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "VICR",
-          "weight": 3.4,
-          "chg_1": 0.14,
-          "chg_7d": 0.21,
-          "chg_30d": -0.41,
-          "chg_start": -1.38,
+          "weight": 3.43,
+          "chg_1": 0.03,
+          "chg_7d": 0.24,
+          "chg_30d": -0.38,
+          "chg_start": -1.35,
           "peak_weight": 5.72,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 3.57,
-            "d7": 20.99,
-            "d30": -13.25
+            "d1": -8.54,
+            "d7": 9.47,
+            "d30": -9.73
           },
-          "contrib_30d": -0.451,
+          "contrib_30d": -0.334,
           "spark": [
-            4.83,
             4.79,
             4.97,
             4.84,
@@ -10327,7 +10375,8 @@
             3.19,
             3.2,
             3.26,
-            3.4
+            3.4,
+            3.43
           ]
         },
         {
@@ -10335,24 +10384,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "NVDA",
-          "weight": 3.26,
-          "chg_1": -0.08,
-          "chg_7d": -0.38,
-          "chg_30d": -5.19,
-          "chg_start": -2.48,
+          "weight": 3.16,
+          "chg_1": -0.1,
+          "chg_7d": -0.48,
+          "chg_30d": -5.29,
+          "chg_start": -2.58,
           "peak_weight": 8.99,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -3.0,
-            "d7": 1.78,
-            "d30": -24.79
+            "d1": -8.04,
+            "d7": -7.84,
+            "d30": -30.7
           },
-          "contrib_30d": -0.808,
+          "contrib_30d": -0.97,
           "spark": [
-            7.25,
             7.27,
             7.13,
             7.04,
@@ -10396,7 +10444,8 @@
             3.64,
             3.52,
             3.34,
-            3.26
+            3.26,
+            3.16
           ]
         },
         {
@@ -10404,24 +10453,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "ONTO",
-          "weight": 3.01,
-          "chg_1": -0.03,
-          "chg_7d": -0.02,
-          "chg_30d": 0.13,
-          "chg_start": 0.31,
+          "weight": 3.07,
+          "chg_1": 0.06,
+          "chg_7d": 0.05,
+          "chg_30d": 0.19,
+          "chg_start": 0.37,
           "peak_weight": 3.83,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -1.55,
-            "d7": 13.1,
-            "d30": 1.73
+            "d1": -5.93,
+            "d7": 7.1,
+            "d30": 3.39
           },
-          "contrib_30d": 0.052,
+          "contrib_30d": 0.104,
           "spark": [
-            3.5,
             3.53,
             3.5,
             3.55,
@@ -10465,7 +10513,8 @@
             3.02,
             3.01,
             3.04,
-            3.01
+            3.01,
+            3.07
           ]
         },
         {
@@ -10473,24 +10522,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "AEIS",
-          "weight": 3.01,
-          "chg_1": -0.05,
-          "chg_7d": 0.05,
-          "chg_30d": 0.22,
-          "chg_start": -0.79,
+          "weight": 3.05,
+          "chg_1": 0.04,
+          "chg_7d": 0.09,
+          "chg_30d": 0.26,
+          "chg_start": -0.75,
           "peak_weight": 3.81,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -2.43,
-            "d7": 15.39,
-            "d30": 4.74
+            "d1": -5.93,
+            "d7": 7.35,
+            "d30": 5.1
           },
-          "contrib_30d": 0.143,
+          "contrib_30d": 0.156,
           "spark": [
-            2.78,
             2.76,
             2.79,
             2.82,
@@ -10534,7 +10582,8 @@
             2.96,
             2.98,
             3.06,
-            3.01
+            3.01,
+            3.05
           ]
         },
         {
@@ -10542,24 +10591,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "MPWR",
-          "weight": 2.66,
-          "chg_1": -0.09,
-          "chg_7d": 0.03,
-          "chg_30d": 0.31,
-          "chg_start": 2.66,
-          "peak_weight": 2.75,
+          "weight": 2.76,
+          "chg_1": 0.1,
+          "chg_7d": 0.13,
+          "chg_30d": 0.41,
+          "chg_start": 2.76,
+          "peak_weight": 2.76,
           "first_seen": "2026-05-25",
           "held_since": "2026-05-25",
-          "days_held": 192,
+          "days_held": 193,
           "since_start": false,
           "perf": {
-            "d1": -3.8,
-            "d7": 14.81,
-            "d30": 10.26
+            "d1": -6.87,
+            "d7": 7.34,
+            "d30": 7.67
           },
-          "contrib_30d": 0.273,
+          "contrib_30d": 0.212,
           "spark": [
-            1.95,
             1.93,
             1.9,
             1.95,
@@ -10603,7 +10651,8 @@
             2.63,
             2.67,
             2.75,
-            2.66
+            2.66,
+            2.76
           ]
         },
         {
@@ -10611,24 +10660,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "ALAB",
-          "weight": 2.57,
-          "chg_1": -0.21,
-          "chg_7d": -0.11,
-          "chg_30d": -0.2,
-          "chg_start": 2.57,
+          "weight": 2.63,
+          "chg_1": 0.06,
+          "chg_7d": -0.05,
+          "chg_30d": -0.14,
+          "chg_start": 2.63,
           "peak_weight": 3.38,
           "first_seen": "2026-06-18",
           "held_since": "2026-06-18",
-          "days_held": 168,
+          "days_held": 169,
           "since_start": false,
           "perf": {
-            "d1": -8.3,
-            "d7": 9.04,
-            "d30": -9.64
+            "d1": -6.95,
+            "d7": -2.15,
+            "d30": -9.35
           },
-          "contrib_30d": -0.248,
+          "contrib_30d": -0.246,
           "spark": [
-            3.29,
             3.26,
             3.17,
             3.04,
@@ -10672,76 +10720,8 @@
             2.68,
             2.79,
             2.78,
-            2.57
-          ]
-        },
-        {
-          "instrument": "FABRINET",
-          "kind": "equity",
-          "currency": "USD",
-          "ticker": "FN",
-          "weight": 2.53,
-          "chg_1": -0.05,
-          "chg_7d": 0.16,
-          "chg_30d": 0.33,
-          "chg_start": -1.15,
-          "peak_weight": 4.12,
-          "first_seen": "2026-05-08",
-          "held_since": "2026-05-08",
-          "days_held": 209,
-          "since_start": true,
-          "perf": {
-            "d1": -2.89,
-            "d7": 21.35,
-            "d30": 11.71
-          },
-          "contrib_30d": 0.296,
-          "spark": [
-            2.26,
-            2.26,
-            2.33,
-            2.33,
-            2.29,
-            2.43,
-            2.53,
-            2.55,
-            2.51,
-            2.48,
-            2.33,
-            2.28,
-            2.3,
-            2.27,
-            2.24,
-            2.21,
-            2.16,
-            2.12,
-            2.13,
-            2.12,
-            2.14,
-            2.22,
-            2.15,
-            2.17,
-            2.2,
-            2.43,
-            2.43,
             2.57,
-            2.67,
-            2.54,
-            2.53,
-            2.48,
-            2.38,
-            2.37,
-            2.38,
-            2.41,
-            2.39,
-            2.39,
-            2.48,
-            2.35,
-            2.37,
-            2.36,
-            2.41,
-            2.58,
-            2.53
+            2.63
           ]
         },
         {
@@ -10749,24 +10729,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "TER",
-          "weight": 2.45,
-          "chg_1": -0.06,
-          "chg_7d": 0.0,
-          "chg_30d": -0.13,
-          "chg_start": 2.45,
+          "weight": 2.53,
+          "chg_1": 0.08,
+          "chg_7d": 0.08,
+          "chg_30d": -0.05,
+          "chg_start": 2.53,
           "peak_weight": 3.2,
           "first_seen": "2026-08-20",
           "held_since": "2026-08-20",
-          "days_held": 105,
+          "days_held": 106,
           "since_start": false,
           "perf": {
-            "d1": -3.08,
-            "d7": 13.6,
-            "d30": -7.61
+            "d1": -5.66,
+            "d7": 7.86,
+            "d30": -4.12
           },
-          "contrib_30d": -0.186,
+          "contrib_30d": -0.104,
           "spark": [
-            3.04,
             3.02,
             3.04,
             3.2,
@@ -10810,7 +10789,77 @@
             2.45,
             2.47,
             2.51,
-            2.45
+            2.45,
+            2.53
+          ]
+        },
+        {
+          "instrument": "FABRINET",
+          "kind": "equity",
+          "currency": "USD",
+          "ticker": "FN",
+          "weight": 2.53,
+          "chg_1": 0.0,
+          "chg_7d": 0.17,
+          "chg_30d": 0.33,
+          "chg_start": -1.15,
+          "peak_weight": 4.12,
+          "first_seen": "2026-05-08",
+          "held_since": "2026-05-08",
+          "days_held": 210,
+          "since_start": true,
+          "perf": {
+            "d1": -8.24,
+            "d7": 7.67,
+            "d30": -3.06
+          },
+          "contrib_30d": -0.077,
+          "spark": [
+            2.26,
+            2.33,
+            2.33,
+            2.29,
+            2.43,
+            2.53,
+            2.55,
+            2.51,
+            2.48,
+            2.33,
+            2.28,
+            2.3,
+            2.27,
+            2.24,
+            2.21,
+            2.16,
+            2.12,
+            2.13,
+            2.12,
+            2.14,
+            2.22,
+            2.15,
+            2.17,
+            2.2,
+            2.43,
+            2.43,
+            2.57,
+            2.67,
+            2.54,
+            2.53,
+            2.48,
+            2.38,
+            2.37,
+            2.38,
+            2.41,
+            2.39,
+            2.39,
+            2.48,
+            2.35,
+            2.37,
+            2.36,
+            2.41,
+            2.58,
+            2.53,
+            2.53
           ]
         },
         {
@@ -10818,24 +10867,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "AGX",
-          "weight": 2.27,
-          "chg_1": 0.09,
-          "chg_7d": -0.02,
-          "chg_30d": -0.04,
-          "chg_start": -1.74,
+          "weight": 2.19,
+          "chg_1": -0.08,
+          "chg_7d": -0.09,
+          "chg_30d": -0.12,
+          "chg_start": -1.82,
           "peak_weight": 4.01,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 3.56,
-            "d7": 13.05,
-            "d30": -4.18
+            "d1": -0.31,
+            "d7": 7.43,
+            "d30": 8.44
           },
-          "contrib_30d": -0.095,
+          "contrib_30d": 0.185,
           "spark": [
-            1.99,
             1.99,
             1.94,
             1.91,
@@ -10879,7 +10927,8 @@
             2.28,
             2.27,
             2.18,
-            2.27
+            2.27,
+            2.19
           ]
         },
         {
@@ -10887,24 +10936,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "CIEN",
-          "weight": 2.11,
-          "chg_1": -0.02,
-          "chg_7d": 0.11,
-          "chg_30d": 0.1,
-          "chg_start": -1.08,
+          "weight": 2.08,
+          "chg_1": -0.03,
+          "chg_7d": 0.08,
+          "chg_30d": 0.07,
+          "chg_start": -1.11,
           "peak_weight": 3.32,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -1.61,
-            "d7": 20.0,
-            "d30": 2.46
+            "d1": -4.31,
+            "d7": 9.42,
+            "d30": 3.13
           },
-          "contrib_30d": 0.052,
+          "contrib_30d": 0.065,
           "spark": [
-            1.91,
             1.89,
             1.98,
             1.99,
@@ -10948,76 +10996,8 @@
             2.0,
             2.03,
             2.13,
-            2.11
-          ]
-        },
-        {
-          "instrument": "CREDO TECHNOLOGY GROUP HOLDI",
-          "kind": "equity",
-          "currency": "USD",
-          "ticker": "CRDO",
-          "weight": 1.95,
-          "chg_1": -0.06,
-          "chg_7d": -0.15,
-          "chg_30d": -0.41,
-          "chg_start": -0.71,
-          "peak_weight": 3.46,
-          "first_seen": "2026-05-08",
-          "held_since": "2026-05-08",
-          "days_held": 209,
-          "since_start": true,
-          "perf": {
-            "d1": -3.42,
-            "d7": 5.83,
-            "d30": -19.28
-          },
-          "contrib_30d": -0.376,
-          "spark": [
-            2.47,
-            2.49,
-            2.61,
-            2.65,
-            2.58,
-            2.64,
-            2.69,
-            2.66,
-            2.69,
-            2.62,
-            2.6,
-            2.5,
-            2.56,
-            2.56,
-            2.56,
-            2.57,
-            2.66,
-            2.61,
-            2.39,
-            2.37,
-            2.51,
-            2.53,
-            2.46,
-            2.41,
-            2.36,
-            2.43,
-            2.24,
-            2.28,
-            2.33,
-            2.27,
-            2.33,
-            2.36,
-            2.29,
-            2.21,
-            2.25,
-            2.23,
-            2.17,
-            2.02,
-            2.22,
-            2.08,
-            2.1,
-            2.1,
-            2.18,
-            2.01,
-            1.95
+            2.11,
+            2.08
           ]
         },
         {
@@ -11025,24 +11005,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "AXTI",
-          "weight": 1.93,
-          "chg_1": -0.06,
-          "chg_7d": 0.11,
-          "chg_30d": -0.42,
-          "chg_start": -0.88,
+          "weight": 2.02,
+          "chg_1": 0.09,
+          "chg_7d": 0.2,
+          "chg_30d": -0.33,
+          "chg_start": -0.79,
           "peak_weight": 3.38,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -3.87,
-            "d7": 20.33,
-            "d30": -20.17
+            "d1": -9.5,
+            "d7": 2.94,
+            "d30": -21.25
           },
-          "contrib_30d": -0.389,
+          "contrib_30d": -0.429,
           "spark": [
-            2.91,
             2.87,
             2.94,
             3.01,
@@ -11086,7 +11065,8 @@
             1.82,
             1.98,
             1.99,
-            1.93
+            1.93,
+            2.02
           ]
         },
         {
@@ -11094,24 +11074,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "MKSI",
-          "weight": 1.88,
-          "chg_1": 0.01,
-          "chg_7d": 0.01,
-          "chg_30d": 0.17,
-          "chg_start": -0.32,
+          "weight": 1.95,
+          "chg_1": 0.07,
+          "chg_7d": 0.08,
+          "chg_30d": 0.24,
+          "chg_start": -0.25,
           "peak_weight": 2.57,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 0.01,
-            "d7": 14.5,
-            "d30": 7.23
+            "d1": -5.22,
+            "d7": 11.64,
+            "d30": 8.69
           },
-          "contrib_30d": 0.136,
+          "contrib_30d": 0.17,
           "spark": [
-            1.77,
             1.76,
             1.74,
             1.75,
@@ -11155,76 +11134,77 @@
             1.87,
             1.85,
             1.87,
-            1.88
+            1.88,
+            1.95
           ]
         },
         {
-          "instrument": "CAMTEK LTD",
+          "instrument": "CREDO TECHNOLOGY GROUP HOLDI",
           "kind": "equity",
           "currency": "USD",
-          "ticker": "CAMT",
-          "weight": 1.82,
-          "chg_1": -0.06,
-          "chg_7d": -0.07,
-          "chg_30d": -0.01,
-          "chg_start": -0.77,
-          "peak_weight": 2.73,
+          "ticker": "CRDO",
+          "weight": 1.92,
+          "chg_1": -0.03,
+          "chg_7d": -0.18,
+          "chg_30d": -0.44,
+          "chg_start": -0.74,
+          "peak_weight": 3.46,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -4.14,
-            "d7": 9.49,
-            "d30": -3.23
+            "d1": -8.53,
+            "d7": -10.13,
+            "d30": -23.91
           },
-          "contrib_30d": -0.059,
+          "contrib_30d": -0.459,
           "spark": [
-            1.97,
-            1.99,
-            1.92,
+            2.49,
+            2.61,
+            2.65,
+            2.58,
+            2.64,
+            2.69,
+            2.66,
+            2.69,
+            2.62,
+            2.6,
+            2.5,
+            2.56,
+            2.56,
+            2.56,
+            2.57,
+            2.66,
+            2.61,
+            2.39,
+            2.37,
+            2.51,
+            2.53,
+            2.46,
+            2.41,
+            2.36,
+            2.43,
+            2.24,
+            2.28,
+            2.33,
+            2.27,
+            2.33,
+            2.36,
+            2.29,
+            2.21,
+            2.25,
+            2.23,
+            2.17,
+            2.02,
+            2.22,
+            2.08,
+            2.1,
+            2.1,
+            2.18,
             2.01,
-            1.97,
-            1.86,
-            1.87,
-            1.9,
-            1.91,
-            1.93,
-            1.88,
-            1.9,
-            1.89,
-            1.96,
-            1.92,
-            1.92,
             1.95,
-            1.93,
-            1.98,
-            1.94,
-            1.94,
-            1.88,
-            1.89,
-            1.87,
-            1.83,
-            1.81,
-            1.84,
-            1.84,
-            1.85,
-            1.8,
-            1.77,
-            1.78,
-            1.78,
-            1.72,
-            1.73,
-            1.79,
-            1.81,
-            1.81,
-            1.82,
-            1.85,
-            1.89,
-            1.89,
-            1.87,
-            1.88,
-            1.82
+            1.92
           ]
         },
         {
@@ -11232,24 +11212,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "INTC",
-          "weight": 1.77,
-          "chg_1": -0.05,
-          "chg_7d": -0.04,
-          "chg_30d": 0.06,
-          "chg_start": 1.77,
+          "weight": 1.8,
+          "chg_1": 0.03,
+          "chg_7d": -0.01,
+          "chg_30d": 0.09,
+          "chg_start": 1.8,
           "peak_weight": 2.74,
           "first_seen": "2026-06-18",
           "held_since": "2026-06-18",
-          "days_held": 168,
+          "days_held": 169,
           "since_start": false,
           "perf": {
-            "d1": -3.26,
-            "d7": 11.07,
-            "d30": 0.88
+            "d1": -5.9,
+            "d7": 3.38,
+            "d30": 1.83
           },
-          "contrib_30d": 0.016,
+          "contrib_30d": 0.033,
           "spark": [
-            2.52,
             2.61,
             2.53,
             2.45,
@@ -11293,6 +11272,76 @@
             1.81,
             1.83,
             1.82,
+            1.77,
+            1.8
+          ]
+        },
+        {
+          "instrument": "CAMTEK LTD",
+          "kind": "equity",
+          "currency": "USD",
+          "ticker": "CAMT",
+          "weight": 1.77,
+          "chg_1": -0.05,
+          "chg_7d": -0.12,
+          "chg_30d": -0.06,
+          "chg_start": -0.82,
+          "peak_weight": 2.73,
+          "first_seen": "2026-05-08",
+          "held_since": "2026-05-08",
+          "days_held": 210,
+          "since_start": true,
+          "perf": {
+            "d1": -4.27,
+            "d7": 0.96,
+            "d30": -1.31
+          },
+          "contrib_30d": -0.023,
+          "spark": [
+            1.99,
+            1.92,
+            2.01,
+            1.97,
+            1.86,
+            1.87,
+            1.9,
+            1.91,
+            1.93,
+            1.88,
+            1.9,
+            1.89,
+            1.96,
+            1.92,
+            1.92,
+            1.95,
+            1.93,
+            1.98,
+            1.94,
+            1.94,
+            1.88,
+            1.89,
+            1.87,
+            1.83,
+            1.81,
+            1.84,
+            1.84,
+            1.85,
+            1.8,
+            1.77,
+            1.78,
+            1.78,
+            1.72,
+            1.73,
+            1.79,
+            1.81,
+            1.81,
+            1.82,
+            1.85,
+            1.89,
+            1.89,
+            1.87,
+            1.88,
+            1.82,
             1.77
           ]
         },
@@ -11301,24 +11350,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "VRT",
-          "weight": 1.58,
-          "chg_1": 0.01,
-          "chg_7d": 0.05,
-          "chg_30d": -0.12,
-          "chg_start": -0.59,
+          "weight": 1.56,
+          "chg_1": -0.02,
+          "chg_7d": 0.03,
+          "chg_30d": -0.14,
+          "chg_start": -0.61,
           "peak_weight": 2.23,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 0.16,
-            "d7": 17.07,
-            "d30": -9.44
+            "d1": -6.99,
+            "d7": 6.97,
+            "d30": -6.95
           },
-          "contrib_30d": -0.149,
+          "contrib_30d": -0.108,
           "spark": [
-            1.44,
             1.39,
             1.38,
             1.37,
@@ -11362,7 +11410,8 @@
             1.53,
             1.52,
             1.57,
-            1.58
+            1.58,
+            1.56
           ]
         },
         {
@@ -11371,23 +11420,22 @@
           "currency": "EUR",
           "ticker": "AIXA.DE",
           "weight": 1.47,
-          "chg_1": 0.01,
-          "chg_7d": -0.03,
+          "chg_1": 0.0,
+          "chg_7d": -0.06,
           "chg_30d": -0.26,
           "chg_start": 1.47,
           "peak_weight": 2.43,
           "first_seen": "2026-05-29",
           "held_since": "2026-05-29",
-          "days_held": 188,
+          "days_held": 189,
           "since_start": false,
           "perf": {
-            "d1": 0.42,
-            "d7": 10.68,
-            "d30": -15.84
+            "d1": -2.81,
+            "d7": 6.66,
+            "d30": -10.6
           },
-          "contrib_30d": -0.233,
+          "contrib_30d": -0.156,
           "spark": [
-            1.45,
             1.51,
             1.41,
             1.48,
@@ -11431,6 +11479,7 @@
             1.53,
             1.51,
             1.46,
+            1.47,
             1.47
           ]
         },
@@ -11439,24 +11488,23 @@
           "kind": "equity",
           "currency": "USD",
           "ticker": "NBIS",
-          "weight": 1.32,
-          "chg_1": -0.01,
-          "chg_7d": 0.07,
-          "chg_30d": -0.46,
-          "chg_start": -0.63,
+          "weight": 1.45,
+          "chg_1": 0.13,
+          "chg_7d": 0.21,
+          "chg_30d": -0.33,
+          "chg_start": -0.5,
           "peak_weight": 2.61,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -1.27,
-            "d7": 20.39,
-            "d30": -27.63
+            "d1": -11.58,
+            "d7": 13.51,
+            "d30": -28.24
           },
-          "contrib_30d": -0.365,
+          "contrib_30d": -0.41,
           "spark": [
-            2.28,
             2.26,
             2.16,
             2.2,
@@ -11500,7 +11548,8 @@
             1.24,
             1.26,
             1.33,
-            1.32
+            1.32,
+            1.45
           ]
         },
         {
@@ -11509,23 +11558,22 @@
           "currency": "USD",
           "ticker": "TTMI",
           "weight": 1.03,
-          "chg_1": -0.01,
+          "chg_1": 0.0,
           "chg_7d": 0.08,
           "chg_30d": -0.04,
           "chg_start": 1.03,
           "peak_weight": 2.19,
           "first_seen": "2026-05-26",
           "held_since": "2026-05-26",
-          "days_held": 191,
+          "days_held": 192,
           "since_start": false,
           "perf": {
-            "d1": -1.33,
-            "d7": 23.95,
-            "d30": -5.85
+            "d1": -9.92,
+            "d7": 4.8,
+            "d30": -9.8
           },
-          "contrib_30d": -0.06,
+          "contrib_30d": -0.101,
           "spark": [
-            1.31,
             1.31,
             1.3,
             1.33,
@@ -11569,6 +11617,7 @@
             0.95,
             0.99,
             1.04,
+            1.03,
             1.03
           ]
         },
@@ -11578,23 +11627,22 @@
           "currency": "EUR",
           "ticker": "SMHN.DE",
           "weight": 0.94,
-          "chg_1": -0.01,
-          "chg_7d": -0.04,
+          "chg_1": 0.0,
+          "chg_7d": -0.08,
           "chg_30d": -0.13,
           "chg_start": 0.94,
           "peak_weight": 1.71,
           "first_seen": "2026-06-01",
           "held_since": "2026-06-01",
-          "days_held": 185,
+          "days_held": 186,
           "since_start": false,
           "perf": {
-            "d1": 1.06,
-            "d7": 7.73,
-            "d30": -11.65
+            "d1": -3.35,
+            "d7": 3.79,
+            "d30": -8.88
           },
-          "contrib_30d": -0.11,
+          "contrib_30d": -0.083,
           "spark": [
-            1.15,
             1.19,
             1.15,
             1.17,
@@ -11638,6 +11686,7 @@
             1.02,
             0.99,
             0.95,
+            0.94,
             0.94
           ]
         },
@@ -11646,20 +11695,19 @@
           "kind": "cash",
           "currency": "ZAR",
           "ticker": null,
-          "weight": 0.41,
-          "chg_1": 0.0,
-          "chg_7d": -0.07,
-          "chg_30d": -0.17,
-          "chg_start": -0.04,
+          "weight": 0.4,
+          "chg_1": -0.01,
+          "chg_7d": -0.08,
+          "chg_30d": -0.18,
+          "chg_start": -0.05,
           "peak_weight": 5.3,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": null,
           "contrib_30d": null,
           "spark": [
-            0.34,
             0.34,
             0.32,
             0.31,
@@ -11703,55 +11751,56 @@
             0.48,
             0.46,
             0.41,
-            0.41
+            0.41,
+            0.4
           ]
         }
       ],
       "attribution": {
-        "covered_weight": 81.64,
-        "implied_30d_pct": -1.332,
+        "covered_weight": 82.08,
+        "implied_30d_pct": -0.802,
         "top_contributors": [
           {
             "instrument": "COHERENT CORP",
-            "contrib": 1.436
+            "contrib": 1.379
           },
           {
-            "instrument": "BLOOM ENERGY C-A",
-            "contrib": 0.745
+            "instrument": "COMFORT SYSTEMS",
+            "contrib": 0.525
           },
           {
             "instrument": "QUANTA SERVICES",
-            "contrib": 0.346
+            "contrib": 0.476
           },
           {
-            "instrument": "FABRINET",
-            "contrib": 0.296
+            "instrument": "BLOOM ENERGY C-A",
+            "contrib": 0.443
           },
           {
             "instrument": "MONOLITHIC POWER",
-            "contrib": 0.273
+            "contrib": 0.212
           }
         ],
         "top_detractors": [
           {
-            "instrument": "LUMENTUM HOL",
-            "contrib": -0.984
-          },
-          {
             "instrument": "NVIDIA CORP",
-            "contrib": -0.808
-          },
-          {
-            "instrument": "VICOR CORP",
-            "contrib": -0.451
-          },
-          {
-            "instrument": "AXT INC",
-            "contrib": -0.389
+            "contrib": -0.97
           },
           {
             "instrument": "CREDO TECHNOLOGY GROUP HOLDI",
-            "contrib": -0.376
+            "contrib": -0.459
+          },
+          {
+            "instrument": "LUMENTUM HOL",
+            "contrib": -0.453
+          },
+          {
+            "instrument": "AXT INC",
+            "contrib": -0.429
+          },
+          {
+            "instrument": "NEBIUS GROUP NV",
+            "contrib": -0.41
           }
         ]
       },
@@ -11898,7 +11947,8 @@
           "2026-11-27",
           "2026-11-30",
           "2026-12-02",
-          "2026-12-03"
+          "2026-12-03",
+          "2026-12-04"
         ],
         "series": [
           {
@@ -12045,7 +12095,8 @@
               6.39,
               6.62,
               6.81,
-              6.94
+              6.94,
+              7.06
             ]
           },
           {
@@ -12192,7 +12243,8 @@
               6.15,
               6.05,
               5.97,
-              6.12
+              6.12,
+              6.01
             ]
           },
           {
@@ -12339,7 +12391,8 @@
               3.8,
               3.89,
               4.94,
-              4.95
+              4.95,
+              4.86
             ]
           },
           {
@@ -12486,7 +12539,8 @@
               4.05,
               4.43,
               4.79,
-              4.73
+              4.73,
+              4.78
             ]
           },
           {
@@ -12633,7 +12687,8 @@
               4.46,
               4.4,
               4.38,
-              4.5
+              4.5,
+              4.51
             ]
           },
           {
@@ -12780,7 +12835,8 @@
               4.36,
               4.31,
               4.32,
-              4.32
+              4.32,
+              4.49
             ]
           },
           {
@@ -12927,7 +12983,8 @@
               3.46,
               3.41,
               3.49,
-              3.67
+              3.67,
+              3.58
             ]
           },
           {
@@ -13074,6 +13131,7 @@
               3.5,
               3.56,
               3.55,
+              3.45,
               3.45
             ]
           },
@@ -13221,7 +13279,8 @@
               3.19,
               3.2,
               3.26,
-              3.4
+              3.4,
+              3.43
             ]
           },
           {
@@ -13368,7 +13427,8 @@
               3.64,
               3.52,
               3.34,
-              3.26
+              3.26,
+              3.16
             ]
           }
         ]
@@ -13502,72 +13562,72 @@
       "name": "EasyETFs Balanced Actively Managed ETF",
       "instrument_page": "https://etfs.easyequities.co.za/easyetf-instrument-page/easybf",
       "market_ticker": "EASYBF.JO",
-      "snapshot_date": "2026-12-03",
-      "snapshots": 142,
+      "snapshot_date": "2026-12-04",
+      "snapshots": 143,
       "nav": {
-        "value_zac": 1203.13,
-        "nav_date": "2026-12-03",
+        "value_zac": 1211.31,
+        "nav_date": "2026-12-04",
         "source_url": "estimate:pcf-weights+yfinance-closes",
-        "captured_at_utc": "2026-12-03T11:36:47Z",
+        "captured_at_utc": "2026-12-04T17:59:23Z",
         "nav_type": "estimated"
       },
       "market": {
         "ticker": "EASYBF.JO",
-        "value_zac": 1221.0,
+        "value_zac": 1211.0,
         "source": "yfinance",
-        "price_at_utc": "2026-12-01T22:00:00Z",
-        "captured_at_utc": "2026-12-03T11:36:51Z"
+        "price_at_utc": "2026-12-03T22:00:00Z",
+        "captured_at_utc": "2026-12-04T17:59:28Z"
       },
       "gap": {
-        "status": "premium",
-        "difference_zac": 17.86999999999989,
-        "difference_pct": 1.4852925286544172,
+        "status": "near_nav",
+        "difference_zac": -0.30999999999994543,
+        "difference_pct": -0.025592127531345855,
         "label": "estimated premium/discount to NAV"
       },
       "nav_returns": {
-        "d1": 0.455,
-        "d7": 6.124,
-        "d30": -3.468,
-        "d90": -8.985,
+        "d1": 0.68,
+        "d7": 3.77,
+        "d30": -2.811,
+        "d90": -8.367,
         "ytd": null,
-        "since_start": -18.384
+        "since_start": -17.829
       },
       "market_returns": {
-        "d1": 1.75,
-        "d7": 7.577,
-        "d30": -2.32,
-        "d90": -7.779,
+        "d1": -0.819,
+        "d7": 3.328,
+        "d30": -3.197,
+        "d90": -9.084,
         "ytd": null,
-        "since_start": -17.5
+        "since_start": -18.176
       },
       "risk": {
-        "vol_ann_pct": 23.87,
+        "vol_ann_pct": 23.81,
         "max_drawdown_pct": -24.37,
         "max_drawdown_date": "2026-11-26",
-        "current_drawdown_pct": -19.73,
+        "current_drawdown_pct": -19.19,
         "best_day_pct": 2.96,
         "best_day_date": "2026-11-27",
         "worst_day_pct": -4.51,
         "worst_day_date": "2026-07-08",
-        "up_days_pct": 50.7,
-        "observations": 142,
+        "up_days_pct": 51.0,
+        "observations": 143,
         "high": 1498.92,
         "high_date": "2026-05-15",
         "low": 1133.7,
         "low_date": "2026-11-26",
-        "range_position_pct": 19.0
+        "range_position_pct": 21.3
       },
       "premium": {
-        "current_pct": 1.485,
-        "mean_pct": 0.572,
-        "median_pct": 0.546,
+        "current_pct": -0.026,
+        "mean_pct": 0.568,
+        "median_pct": 0.54,
         "max_pct": 3.762,
         "min_pct": -3.683,
-        "pct_days_premium": 65.4,
-        "pct_days_discount": 20.3,
-        "zscore": 0.72,
-        "percentile": 77.0,
-        "observations": 133
+        "pct_days_premium": 64.9,
+        "pct_days_discount": 20.1,
+        "zscore": -0.47,
+        "percentile": 25.0,
+        "observations": 134
       },
       "series": {
         "nav": [
@@ -14142,6 +14202,10 @@
           [
             "2026-12-03",
             1203.13
+          ],
+          [
+            "2026-12-04",
+            1211.31
           ]
         ],
         "market": [
@@ -14636,6 +14700,10 @@
           [
             "2026-12-01",
             1221.0
+          ],
+          [
+            "2026-12-03",
+            1211.0
           ]
         ],
         "premium": [
@@ -15170,25 +15238,29 @@
           [
             "2026-12-03",
             1.485
+          ],
+          [
+            "2026-12-04",
+            -0.026
           ]
         ]
       },
       "concentration": {
         "positions": 27,
-        "total_weight": 99.78,
-        "cash_pct": 4.54,
-        "top1_pct": 17.3,
-        "top5_pct": 59.83,
-        "top10_pct": 75.45,
-        "hhi": 0.1005,
-        "effective_n": 10.0,
+        "total_weight": 99.73,
+        "cash_pct": 4.51,
+        "top1_pct": 17.4,
+        "top5_pct": 60.02,
+        "top10_pct": 75.62,
+        "hhi": 0.101,
+        "effective_n": 9.9,
         "currency": {
-          "ZAR": 99.78
+          "ZAR": 99.73
         },
         "kind": {
-          "fund": 60.6,
-          "equity": 34.64,
-          "cash": 4.54
+          "fund": 60.78,
+          "equity": 34.44,
+          "cash": 4.51
         }
       },
       "snapshot_stats": [
@@ -16185,6 +16257,13 @@
           "cash_pct": 4.54,
           "top10_pct": 75.45,
           "positions": 27
+        },
+        {
+          "date": "2026-12-04",
+          "turnover_pct": 0.39,
+          "cash_pct": 4.51,
+          "top10_pct": 75.62,
+          "positions": 27
         }
       ],
       "holdings": [
@@ -16193,24 +16272,23 @@
           "kind": "fund",
           "currency": "ZAR",
           "ticker": "EASYGE.JO",
-          "weight": 17.3,
+          "weight": 17.4,
           "chg_1": 0.1,
-          "chg_7d": 1.5,
-          "chg_30d": 0.1,
-          "chg_start": -4.2,
+          "chg_7d": 1.2,
+          "chg_30d": 0.2,
+          "chg_start": -4.1,
           "peak_weight": 22.2,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 0.97,
-            "d7": 12.17,
-            "d30": -1.24
+            "d1": -3.6,
+            "d7": 9.69,
+            "d30": -4.3
           },
-          "contrib_30d": -0.214,
+          "contrib_30d": -0.748,
           "spark": [
-            19.5,
             19.5,
             19.9,
             20.2,
@@ -16254,7 +16332,8 @@
             16.2,
             16.1,
             17.2,
-            17.3
+            17.3,
+            17.4
           ]
         },
         {
@@ -16264,22 +16343,21 @@
           "ticker": "EASYAI.JO",
           "weight": 16.2,
           "chg_1": 0.0,
-          "chg_7d": 1.5,
+          "chg_7d": 1.1,
           "chg_30d": -0.4,
           "chg_start": -5.3,
           "peak_weight": 22.3,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -0.45,
-            "d7": 10.94,
-            "d30": -5.21
+            "d1": -4.68,
+            "d7": 8.17,
+            "d30": -8.56
           },
-          "contrib_30d": -0.845,
+          "contrib_30d": -1.386,
           "spark": [
-            19.7,
             19.5,
             20.2,
             20.5,
@@ -16323,6 +16401,7 @@
             15.1,
             15.0,
             16.2,
+            16.2,
             16.2
           ]
         },
@@ -16332,23 +16411,22 @@
           "currency": "ZAR",
           "ticker": "STXGOV.JO",
           "weight": 13.4,
-          "chg_1": -0.1,
-          "chg_7d": -1.0,
+          "chg_1": 0.0,
+          "chg_7d": -0.7,
           "chg_30d": 0.1,
           "chg_start": 6.07,
           "peak_weight": 14.4,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 0.42,
-            "d7": 0.32,
-            "d30": -1.36
+            "d1": -0.42,
+            "d7": 0.0,
+            "d30": -1.67
           },
-          "contrib_30d": -0.182,
+          "contrib_30d": -0.224,
           "spark": [
-            12.6,
             12.7,
             12.5,
             12.2,
@@ -16392,6 +16470,7 @@
             14.1,
             14.0,
             13.5,
+            13.4,
             13.4
           ]
         },
@@ -16400,24 +16479,23 @@
           "kind": "fund",
           "currency": "ZAR",
           "ticker": "GLD.JO",
-          "weight": 7.77,
-          "chg_1": -0.02,
-          "chg_7d": -0.27,
-          "chg_30d": -0.08,
-          "chg_start": 4.34,
+          "weight": 7.91,
+          "chg_1": 0.14,
+          "chg_7d": -0.08,
+          "chg_30d": 0.06,
+          "chg_start": 4.48,
           "peak_weight": 8.41,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 1.98,
-            "d7": 3.54,
-            "d30": -0.81
+            "d1": -0.88,
+            "d7": 2.32,
+            "d30": -1.09
           },
-          "contrib_30d": -0.063,
+          "contrib_30d": -0.086,
           "spark": [
-            7.71,
             7.72,
             7.73,
             7.56,
@@ -16461,7 +16539,8 @@
             7.99,
             8.05,
             7.79,
-            7.77
+            7.77,
+            7.91
           ]
         },
         {
@@ -16469,24 +16548,23 @@
           "kind": "fund",
           "currency": "ZAR",
           "ticker": "STXNDQ.JO",
-          "weight": 5.16,
-          "chg_1": 0.01,
-          "chg_7d": -0.01,
-          "chg_30d": 0.13,
-          "chg_start": 0.51,
+          "weight": 5.11,
+          "chg_1": -0.05,
+          "chg_7d": -0.08,
+          "chg_30d": 0.08,
+          "chg_start": 0.46,
           "peak_weight": 5.23,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -0.98,
-            "d7": 2.7,
-            "d30": 1.05
+            "d1": -1.29,
+            "d7": 3.24,
+            "d30": 0.45
           },
-          "contrib_30d": 0.054,
+          "contrib_30d": 0.023,
           "spark": [
-            4.98,
             5.02,
             5.0,
             4.97,
@@ -16530,7 +16608,8 @@
             5.19,
             5.13,
             5.15,
-            5.16
+            5.16,
+            5.11
           ]
         },
         {
@@ -16538,24 +16617,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "CPI.JO",
-          "weight": 5.08,
-          "chg_1": -0.16,
+          "weight": 4.97,
+          "chg_1": -0.11,
           "chg_7d": -0.45,
-          "chg_30d": 0.01,
-          "chg_start": 5.08,
+          "chg_30d": -0.1,
+          "chg_start": 4.97,
           "peak_weight": 5.6,
           "first_seen": "2026-08-27",
           "held_since": "2026-08-27",
-          "days_held": 98,
+          "days_held": 99,
           "since_start": false,
           "perf": {
-            "d1": 0.21,
-            "d7": -1.88,
-            "d30": -1.38
+            "d1": -0.46,
+            "d7": -4.88,
+            "d30": -3.59
           },
-          "contrib_30d": -0.07,
+          "contrib_30d": -0.178,
           "spark": [
-            4.55,
             4.49,
             4.26,
             4.36,
@@ -16599,7 +16677,8 @@
             5.42,
             5.46,
             5.24,
-            5.08
+            5.08,
+            4.97
           ]
         },
         {
@@ -16607,20 +16686,19 @@
           "kind": "cash",
           "currency": "ZAR",
           "ticker": null,
-          "weight": 4.54,
-          "chg_1": 0.11,
-          "chg_7d": -0.21,
-          "chg_30d": 0.22,
-          "chg_start": -1.59,
+          "weight": 4.51,
+          "chg_1": -0.03,
+          "chg_7d": -0.1,
+          "chg_30d": 0.19,
+          "chg_start": -1.62,
           "peak_weight": 10.4,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": null,
           "contrib_30d": null,
           "spark": [
-            1.5,
             1.51,
             1.48,
             1.61,
@@ -16664,7 +16742,8 @@
             4.61,
             4.6,
             4.43,
-            4.54
+            4.54,
+            4.51
           ]
         },
         {
@@ -16672,24 +16751,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "PAN.JO",
-          "weight": 3.11,
-          "chg_1": -0.07,
-          "chg_7d": -0.11,
-          "chg_30d": -0.14,
-          "chg_start": -1.79,
+          "weight": 3.14,
+          "chg_1": 0.03,
+          "chg_7d": -0.21,
+          "chg_30d": -0.11,
+          "chg_start": -1.76,
           "peak_weight": 4.9,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 3.8,
-            "d7": 0.86,
-            "d30": -2.48
+            "d1": -0.27,
+            "d7": -3.58,
+            "d30": -4.69
           },
-          "contrib_30d": -0.077,
+          "contrib_30d": -0.147,
           "spark": [
-            3.36,
             3.39,
             3.43,
             3.38,
@@ -16733,7 +16811,8 @@
             3.35,
             3.41,
             3.18,
-            3.11
+            3.11,
+            3.14
           ]
         },
         {
@@ -16742,23 +16821,22 @@
           "currency": "ZAR",
           "ticker": "BHG.JO",
           "weight": 2.6,
-          "chg_1": 0.03,
+          "chg_1": 0.0,
           "chg_7d": 0.04,
           "chg_30d": 0.0,
           "chg_start": 0.14,
           "peak_weight": 2.84,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 0.46,
-            "d7": 6.25,
-            "d30": -0.01
+            "d1": 0.32,
+            "d7": 4.29,
+            "d30": 0.67
           },
-          "contrib_30d": -0.0,
+          "contrib_30d": 0.017,
           "spark": [
-            2.5,
             2.51,
             2.46,
             2.46,
@@ -16802,76 +16880,8 @@
             2.56,
             2.62,
             2.57,
+            2.6,
             2.6
-          ]
-        },
-        {
-          "instrument": "Grindrod Ltd",
-          "kind": "equity",
-          "currency": "ZAR",
-          "ticker": "GND.JO",
-          "weight": 2.42,
-          "chg_1": 0.09,
-          "chg_7d": 0.03,
-          "chg_30d": 0.12,
-          "chg_start": 2.42,
-          "peak_weight": 2.51,
-          "first_seen": "2026-05-20",
-          "held_since": "2026-05-20",
-          "days_held": 197,
-          "since_start": false,
-          "perf": {
-            "d1": 0.28,
-            "d7": 6.68,
-            "d30": 3.77
-          },
-          "contrib_30d": 0.091,
-          "spark": [
-            2.26,
-            2.28,
-            2.12,
-            2.05,
-            2.06,
-            2.1,
-            2.11,
-            2.08,
-            2.1,
-            2.16,
-            2.2,
-            2.18,
-            2.24,
-            2.2,
-            2.23,
-            2.29,
-            2.32,
-            2.39,
-            2.41,
-            2.39,
-            2.39,
-            2.4,
-            2.36,
-            2.38,
-            2.3,
-            2.29,
-            2.42,
-            2.38,
-            2.36,
-            2.32,
-            2.28,
-            2.31,
-            2.3,
-            2.3,
-            2.32,
-            2.31,
-            2.25,
-            2.33,
-            2.31,
-            2.28,
-            2.39,
-            2.38,
-            2.44,
-            2.33,
-            2.42
           ]
         },
         {
@@ -16879,24 +16889,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "ANG.JO",
-          "weight": 2.41,
-          "chg_1": -0.03,
-          "chg_7d": 0.01,
-          "chg_30d": 0.04,
-          "chg_start": 0.36,
+          "weight": 2.48,
+          "chg_1": 0.07,
+          "chg_7d": 0.05,
+          "chg_30d": 0.11,
+          "chg_start": 0.43,
           "peak_weight": 3.14,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 2.52,
-            "d7": 6.42,
-            "d30": 3.49
+            "d1": -1.03,
+            "d7": 1.6,
+            "d30": 3.58
           },
-          "contrib_30d": 0.084,
+          "contrib_30d": 0.089,
           "spark": [
-            2.47,
             2.48,
             2.49,
             2.45,
@@ -16940,6 +16949,76 @@
             2.43,
             2.54,
             2.44,
+            2.41,
+            2.48
+          ]
+        },
+        {
+          "instrument": "Grindrod Ltd",
+          "kind": "equity",
+          "currency": "ZAR",
+          "ticker": "GND.JO",
+          "weight": 2.41,
+          "chg_1": -0.01,
+          "chg_7d": 0.03,
+          "chg_30d": 0.11,
+          "chg_start": 2.41,
+          "peak_weight": 2.51,
+          "first_seen": "2026-05-20",
+          "held_since": "2026-05-20",
+          "days_held": 198,
+          "since_start": false,
+          "perf": {
+            "d1": 1.65,
+            "d7": 5.33,
+            "d30": 5.33
+          },
+          "contrib_30d": 0.129,
+          "spark": [
+            2.28,
+            2.12,
+            2.05,
+            2.06,
+            2.1,
+            2.11,
+            2.08,
+            2.1,
+            2.16,
+            2.2,
+            2.18,
+            2.24,
+            2.2,
+            2.23,
+            2.29,
+            2.32,
+            2.39,
+            2.41,
+            2.39,
+            2.39,
+            2.4,
+            2.36,
+            2.38,
+            2.3,
+            2.29,
+            2.42,
+            2.38,
+            2.36,
+            2.32,
+            2.28,
+            2.31,
+            2.3,
+            2.3,
+            2.32,
+            2.31,
+            2.25,
+            2.33,
+            2.31,
+            2.28,
+            2.39,
+            2.38,
+            2.44,
+            2.33,
+            2.42,
             2.41
           ]
         },
@@ -16948,24 +17027,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "VKE.JO",
-          "weight": 2.33,
-          "chg_1": 0.01,
-          "chg_7d": -0.11,
-          "chg_30d": 0.0,
-          "chg_start": 1.13,
+          "weight": 2.32,
+          "chg_1": -0.01,
+          "chg_7d": -0.08,
+          "chg_30d": -0.01,
+          "chg_start": 1.12,
           "peak_weight": 2.46,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 0.16,
-            "d7": 1.8,
-            "d30": -2.24
+            "d1": -0.72,
+            "d7": 0.61,
+            "d30": -2.71
           },
-          "contrib_30d": -0.052,
+          "contrib_30d": -0.063,
           "spark": [
-            2.1,
             2.13,
             2.06,
             2.02,
@@ -17009,7 +17087,8 @@
             2.4,
             2.41,
             2.32,
-            2.33
+            2.33,
+            2.32
           ]
         },
         {
@@ -17017,24 +17096,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "FFB.JO",
-          "weight": 2.29,
+          "weight": 2.3,
           "chg_1": 0.01,
-          "chg_7d": -0.14,
-          "chg_30d": 0.04,
-          "chg_start": 1.11,
+          "chg_7d": -0.04,
+          "chg_30d": 0.05,
+          "chg_start": 1.12,
           "peak_weight": 2.43,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 1.67,
-            "d7": 4.04,
-            "d30": 0.36
+            "d1": -1.37,
+            "d7": 0.95,
+            "d30": -1.77
           },
-          "contrib_30d": 0.008,
+          "contrib_30d": -0.041,
           "spark": [
-            2.09,
             2.1,
             2.06,
             2.01,
@@ -17078,7 +17156,8 @@
             2.34,
             2.36,
             2.28,
-            2.29
+            2.29,
+            2.3
           ]
         },
         {
@@ -17086,24 +17165,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "RES.JO",
-          "weight": 2.0,
-          "chg_1": -0.01,
-          "chg_7d": -0.14,
-          "chg_30d": -0.1,
-          "chg_start": 2.0,
+          "weight": 1.98,
+          "chg_1": -0.02,
+          "chg_7d": -0.09,
+          "chg_30d": -0.12,
+          "chg_start": 1.98,
           "peak_weight": 2.19,
           "first_seen": "2026-05-20",
           "held_since": "2026-05-20",
-          "days_held": 197,
+          "days_held": 198,
           "since_start": false,
           "perf": {
-            "d1": 0.04,
-            "d7": 1.01,
-            "d30": -4.96
+            "d1": -0.2,
+            "d7": -0.73,
+            "d30": -5.91
           },
-          "contrib_30d": -0.099,
+          "contrib_30d": -0.117,
           "spark": [
-            1.94,
             1.95,
             1.88,
             1.85,
@@ -17147,7 +17225,8 @@
             2.07,
             2.09,
             2.01,
-            2.0
+            2.0,
+            1.98
           ]
         },
         {
@@ -17155,24 +17234,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "AGL.JO",
-          "weight": 1.71,
-          "chg_1": 0.02,
-          "chg_7d": 0.06,
-          "chg_30d": -0.06,
-          "chg_start": 1.71,
+          "weight": 1.7,
+          "chg_1": -0.01,
+          "chg_7d": 0.05,
+          "chg_30d": -0.07,
+          "chg_start": 1.7,
           "peak_weight": 1.84,
           "first_seen": "2026-05-20",
           "held_since": "2026-05-20",
-          "days_held": 197,
+          "days_held": 198,
           "since_start": false,
           "perf": {
-            "d1": -0.39,
-            "d7": 7.59,
-            "d30": -5.12
+            "d1": -0.1,
+            "d7": 5.58,
+            "d30": -4.78
           },
-          "contrib_30d": -0.088,
+          "contrib_30d": -0.081,
           "spark": [
-            1.72,
             1.74,
             1.7,
             1.72,
@@ -17216,7 +17294,8 @@
             1.65,
             1.69,
             1.69,
-            1.71
+            1.71,
+            1.7
           ]
         },
         {
@@ -17224,24 +17303,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "GLN.JO",
-          "weight": 1.59,
-          "chg_1": 0.01,
-          "chg_7d": 0.05,
-          "chg_30d": -0.02,
-          "chg_start": 1.59,
+          "weight": 1.56,
+          "chg_1": -0.03,
+          "chg_7d": 0.02,
+          "chg_30d": -0.05,
+          "chg_start": 1.56,
           "peak_weight": 1.79,
           "first_seen": "2026-05-20",
           "held_since": "2026-05-20",
-          "days_held": 197,
+          "days_held": 198,
           "since_start": false,
           "perf": {
-            "d1": -0.96,
-            "d7": 6.55,
-            "d30": -3.24
+            "d1": -0.63,
+            "d7": 3.4,
+            "d30": -3.82
           },
-          "contrib_30d": -0.051,
+          "contrib_30d": -0.06,
           "spark": [
-            1.58,
             1.6,
             1.56,
             1.58,
@@ -17285,7 +17363,8 @@
             1.54,
             1.57,
             1.58,
-            1.59
+            1.59,
+            1.56
           ]
         },
         {
@@ -17293,24 +17372,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "BOX.JO",
-          "weight": 1.48,
-          "chg_1": -0.03,
+          "weight": 1.46,
+          "chg_1": -0.02,
           "chg_7d": -0.13,
-          "chg_30d": 0.0,
-          "chg_start": 1.48,
+          "chg_30d": -0.02,
+          "chg_start": 1.46,
           "peak_weight": 1.61,
           "first_seen": "2026-05-20",
           "held_since": "2026-05-20",
-          "days_held": 197,
+          "days_held": 198,
           "since_start": false,
           "perf": {
-            "d1": -0.81,
-            "d7": -3.73,
-            "d30": -0.58
+            "d1": 1.52,
+            "d7": -1.57,
+            "d30": 1.12
           },
-          "contrib_30d": -0.009,
+          "contrib_30d": 0.016,
           "spark": [
-            1.3,
             1.29,
             1.25,
             1.23,
@@ -17354,76 +17432,8 @@
             1.59,
             1.58,
             1.51,
-            1.48
-          ]
-        },
-        {
-          "instrument": "Naspers Ltd - N Shares",
-          "kind": "equity",
-          "currency": "ZAR",
-          "ticker": "NPN.JO",
-          "weight": 1.17,
-          "chg_1": 0.01,
-          "chg_7d": 0.01,
-          "chg_30d": -0.03,
-          "chg_start": -0.68,
-          "peak_weight": 1.85,
-          "first_seen": "2026-05-08",
-          "held_since": "2026-05-08",
-          "days_held": 209,
-          "since_start": true,
-          "perf": {
-            "d1": -1.22,
-            "d7": 4.61,
-            "d30": -7.46
-          },
-          "contrib_30d": -0.087,
-          "spark": [
-            1.17,
-            1.15,
-            1.13,
-            1.1,
-            1.12,
-            1.12,
-            1.15,
-            1.13,
-            1.17,
-            1.17,
-            1.18,
-            1.17,
-            1.22,
-            1.22,
-            1.2,
-            1.21,
-            1.16,
-            1.19,
-            1.21,
-            1.18,
-            1.19,
-            1.17,
-            1.17,
-            1.19,
-            1.2,
-            1.22,
-            1.41,
-            1.36,
-            1.35,
-            1.37,
-            1.32,
-            1.29,
-            1.27,
-            1.32,
-            1.29,
-            1.23,
-            1.18,
-            1.17,
-            1.21,
-            1.18,
-            1.16,
-            1.15,
-            1.2,
-            1.16,
-            1.17
+            1.48,
+            1.46
           ]
         },
         {
@@ -17431,24 +17441,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "LEW.JO",
-          "weight": 1.16,
-          "chg_1": -0.02,
-          "chg_7d": -0.12,
-          "chg_30d": 0.09,
-          "chg_start": 0.11,
+          "weight": 1.17,
+          "chg_1": 0.01,
+          "chg_7d": -0.08,
+          "chg_30d": 0.1,
+          "chg_start": 0.12,
           "peak_weight": 1.28,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 1.01,
-            "d7": -2.14,
-            "d30": 7.96
+            "d1": 0.54,
+            "d7": -1.06,
+            "d30": 9.14
           },
-          "contrib_30d": 0.092,
+          "contrib_30d": 0.107,
           "spark": [
-            0.97,
             0.98,
             0.94,
             0.95,
@@ -17492,7 +17501,77 @@
             1.25,
             1.24,
             1.18,
-            1.16
+            1.16,
+            1.17
+          ]
+        },
+        {
+          "instrument": "Naspers Ltd - N Shares",
+          "kind": "equity",
+          "currency": "ZAR",
+          "ticker": "NPN.JO",
+          "weight": 1.14,
+          "chg_1": -0.03,
+          "chg_7d": -0.01,
+          "chg_30d": -0.06,
+          "chg_start": -0.71,
+          "peak_weight": 1.85,
+          "first_seen": "2026-05-08",
+          "held_since": "2026-05-08",
+          "days_held": 210,
+          "since_start": true,
+          "perf": {
+            "d1": 0.98,
+            "d7": 0.49,
+            "d30": -7.26
+          },
+          "contrib_30d": -0.083,
+          "spark": [
+            1.15,
+            1.13,
+            1.1,
+            1.12,
+            1.12,
+            1.15,
+            1.13,
+            1.17,
+            1.17,
+            1.18,
+            1.17,
+            1.22,
+            1.22,
+            1.2,
+            1.21,
+            1.16,
+            1.19,
+            1.21,
+            1.18,
+            1.19,
+            1.17,
+            1.17,
+            1.19,
+            1.2,
+            1.22,
+            1.41,
+            1.36,
+            1.35,
+            1.37,
+            1.32,
+            1.29,
+            1.27,
+            1.32,
+            1.29,
+            1.23,
+            1.18,
+            1.17,
+            1.21,
+            1.18,
+            1.16,
+            1.15,
+            1.2,
+            1.16,
+            1.17,
+            1.14
           ]
         },
         {
@@ -17502,22 +17581,21 @@
           "ticker": "CFR.JO",
           "weight": 1.07,
           "chg_1": 0.0,
-          "chg_7d": -0.07,
+          "chg_7d": -0.03,
           "chg_30d": 0.11,
           "chg_start": 1.07,
           "peak_weight": 1.14,
           "first_seen": "2026-08-14",
           "held_since": "2026-08-14",
-          "days_held": 111,
+          "days_held": 112,
           "since_start": false,
           "perf": {
-            "d1": -0.52,
-            "d7": 1.17,
-            "d30": 8.14
+            "d1": -1.26,
+            "d7": 1.27,
+            "d30": 7.7
           },
-          "contrib_30d": 0.087,
+          "contrib_30d": 0.082,
           "spark": [
-            0.93,
             0.94,
             0.92,
             0.9,
@@ -17561,6 +17639,7 @@
             1.1,
             1.09,
             1.07,
+            1.07,
             1.07
           ]
         },
@@ -17569,24 +17648,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "PPE.JO",
-          "weight": 0.78,
-          "chg_1": 0.07,
-          "chg_7d": -0.07,
-          "chg_30d": -0.08,
-          "chg_start": 0.12,
+          "weight": 0.79,
+          "chg_1": 0.01,
+          "chg_7d": -0.06,
+          "chg_30d": -0.07,
+          "chg_start": 0.13,
           "peak_weight": 0.91,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 4.79,
-            "d7": 0.0,
-            "d30": -5.91
+            "d1": -8.24,
+            "d7": -8.24,
+            "d30": -16.13
           },
-          "contrib_30d": -0.046,
+          "contrib_30d": -0.127,
           "spark": [
-            0.8,
             0.8,
             0.79,
             0.74,
@@ -17630,7 +17708,8 @@
             0.85,
             0.83,
             0.71,
-            0.78
+            0.78,
+            0.79
           ]
         },
         {
@@ -17638,24 +17717,23 @@
           "kind": "fund",
           "currency": "ZAR",
           "ticker": "STXGOV.JO",
-          "weight": 0.77,
+          "weight": 0.76,
           "chg_1": -0.01,
-          "chg_7d": -0.05,
-          "chg_30d": 0.02,
-          "chg_start": 0.07,
+          "chg_7d": -0.04,
+          "chg_30d": 0.01,
+          "chg_start": 0.06,
           "peak_weight": 0.82,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": 0.42,
-            "d7": 0.32,
-            "d30": -1.36
+            "d1": -0.42,
+            "d7": 0.0,
+            "d30": -1.67
           },
-          "contrib_30d": -0.01,
+          "contrib_30d": -0.013,
           "spark": [
-            0.71,
             0.72,
             0.71,
             0.69,
@@ -17699,7 +17777,8 @@
             0.8,
             0.8,
             0.78,
-            0.77
+            0.77,
+            0.76
           ]
         },
         {
@@ -17707,24 +17786,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "MTN.JO",
-          "weight": 0.74,
-          "chg_1": 0.01,
+          "weight": 0.72,
+          "chg_1": -0.02,
           "chg_7d": -0.02,
-          "chg_30d": 0.09,
-          "chg_start": -0.3,
+          "chg_30d": 0.07,
+          "chg_start": -0.32,
           "peak_weight": 1.47,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -0.29,
-            "d7": 4.14,
-            "d30": 11.11
+            "d1": -0.55,
+            "d7": 1.48,
+            "d30": 9.48
           },
-          "contrib_30d": 0.082,
+          "contrib_30d": 0.068,
           "spark": [
-            0.55,
             0.52,
             0.51,
             0.51,
@@ -17768,7 +17846,8 @@
             0.74,
             0.75,
             0.73,
-            0.74
+            0.74,
+            0.72
           ]
         },
         {
@@ -17776,24 +17855,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "INP.JO",
-          "weight": 0.63,
-          "chg_1": 0.0,
-          "chg_7d": -0.02,
-          "chg_30d": 0.0,
-          "chg_start": 0.63,
+          "weight": 0.61,
+          "chg_1": -0.02,
+          "chg_7d": -0.03,
+          "chg_30d": -0.02,
+          "chg_start": 0.61,
           "peak_weight": 0.67,
           "first_seen": "2026-08-14",
           "held_since": "2026-08-14",
-          "days_held": 111,
+          "days_held": 112,
           "since_start": false,
           "perf": {
-            "d1": -1.96,
-            "d7": 1.12,
-            "d30": -3.93
+            "d1": 0.28,
+            "d7": 1.21,
+            "d30": -3.5
           },
-          "contrib_30d": -0.025,
+          "contrib_30d": -0.021,
           "spark": [
-            0.58,
             0.59,
             0.58,
             0.56,
@@ -17837,7 +17915,8 @@
             0.64,
             0.64,
             0.63,
-            0.63
+            0.63,
+            0.61
           ]
         },
         {
@@ -17845,24 +17924,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "ANH.JO",
-          "weight": 0.58,
-          "chg_1": 0.01,
-          "chg_7d": -0.05,
-          "chg_30d": 0.02,
-          "chg_start": 0.58,
+          "weight": 0.57,
+          "chg_1": -0.01,
+          "chg_7d": -0.03,
+          "chg_30d": 0.01,
+          "chg_start": 0.57,
           "peak_weight": 1.1,
           "first_seen": "2026-05-22",
           "held_since": "2026-05-22",
-          "days_held": 195,
+          "days_held": 196,
           "since_start": false,
           "perf": {
-            "d1": -1.3,
-            "d7": -1.6,
-            "d30": 0.07
+            "d1": 0.22,
+            "d7": -1.14,
+            "d30": 0.55
           },
-          "contrib_30d": 0.0,
+          "contrib_30d": 0.003,
           "spark": [
-            0.47,
             0.47,
             0.46,
             0.46,
@@ -17906,7 +17984,8 @@
             0.6,
             0.6,
             0.57,
-            0.58
+            0.58,
+            0.57
           ]
         },
         {
@@ -17914,24 +17993,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "NY1.JO",
-          "weight": 0.54,
-          "chg_1": -0.02,
+          "weight": 0.53,
+          "chg_1": -0.01,
           "chg_7d": -0.06,
-          "chg_30d": -0.12,
-          "chg_start": -0.15,
+          "chg_30d": -0.13,
+          "chg_start": -0.16,
           "peak_weight": 0.72,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -0.62,
-            "d7": -5.81,
-            "d30": -21.28
+            "d1": 1.11,
+            "d7": -5.06,
+            "d30": -20.83
           },
-          "contrib_30d": -0.115,
+          "contrib_30d": -0.11,
           "spark": [
-            0.63,
             0.64,
             0.62,
             0.62,
@@ -17975,7 +18053,8 @@
             0.59,
             0.59,
             0.56,
-            0.54
+            0.54,
+            0.53
           ]
         },
         {
@@ -17983,24 +18062,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "N91.JO",
-          "weight": 0.49,
-          "chg_1": -0.01,
-          "chg_7d": -0.03,
-          "chg_30d": -0.09,
-          "chg_start": -0.1,
+          "weight": 0.47,
+          "chg_1": -0.02,
+          "chg_7d": -0.05,
+          "chg_30d": -0.11,
+          "chg_start": -0.12,
           "peak_weight": 0.61,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -2.4,
-            "d7": -4.62,
-            "d30": -20.31
+            "d1": 1.97,
+            "d7": -3.64,
+            "d30": -18.77
           },
-          "contrib_30d": -0.1,
+          "contrib_30d": -0.088,
           "spark": [
-            0.55,
             0.56,
             0.54,
             0.54,
@@ -18044,7 +18122,8 @@
             0.52,
             0.52,
             0.5,
-            0.49
+            0.49,
+            0.47
           ]
         },
         {
@@ -18052,24 +18131,23 @@
           "kind": "equity",
           "currency": "ZAR",
           "ticker": "SSU.JO",
-          "weight": 0.46,
-          "chg_1": 0.0,
-          "chg_7d": -0.05,
-          "chg_30d": 0.03,
-          "chg_start": 0.05,
+          "weight": 0.45,
+          "chg_1": -0.01,
+          "chg_7d": -0.04,
+          "chg_30d": 0.02,
+          "chg_start": 0.04,
           "peak_weight": 0.51,
           "first_seen": "2026-05-08",
           "held_since": "2026-05-08",
-          "days_held": 209,
+          "days_held": 210,
           "since_start": true,
           "perf": {
-            "d1": -2.12,
-            "d7": -3.98,
-            "d30": 2.71
+            "d1": -1.03,
+            "d7": -2.04,
+            "d30": 2.32
           },
-          "contrib_30d": 0.012,
+          "contrib_30d": 0.01,
           "spark": [
-            0.39,
             0.41,
             0.41,
             0.4,
@@ -18113,55 +18191,56 @@
             0.49,
             0.48,
             0.46,
-            0.46
+            0.46,
+            0.45
           ]
         }
       ],
       "attribution": {
-        "covered_weight": 95.24,
-        "implied_30d_pct": -1.623,
+        "covered_weight": 95.22,
+        "implied_30d_pct": -3.029,
         "top_contributors": [
           {
-            "instrument": "Lewis Group Ltd",
-            "contrib": 0.092
-          },
-          {
             "instrument": "Grindrod Ltd",
-            "contrib": 0.091
+            "contrib": 0.129
           },
           {
-            "instrument": "CIE FINANCIERE R",
-            "contrib": 0.087
+            "instrument": "Lewis Group Ltd",
+            "contrib": 0.107
           },
           {
             "instrument": "ANGLOGOLD ASHANTI PLC",
-            "contrib": 0.084
+            "contrib": 0.089
+          },
+          {
+            "instrument": "CIE FINANCIERE R",
+            "contrib": 0.082
           },
           {
             "instrument": "MTN Group Ltd",
-            "contrib": 0.082
+            "contrib": 0.068
           }
         ],
         "top_detractors": [
           {
             "instrument": "AI ACTIVELY MANAGED ETF",
-            "contrib": -0.845
+            "contrib": -1.386
           },
           {
             "instrument": "EGE ACTIVELY MANAGED ETF",
-            "contrib": -0.214
+            "contrib": -0.748
           },
           {
             "instrument": "Satrix SA Bond Portfolio",
-            "contrib": -0.182
+            "contrib": -0.224
           },
           {
-            "instrument": "NINETY ONE LTD",
-            "contrib": -0.115
+            "instrument": "CAPITEC LIMITED",
+            "contrib": -0.178
           },
           {
-            "instrument": "Ninety One Plc",
-            "contrib": -0.1
+            "instrument": "Pan African Resource",
+            "contrib": -0.147
           }
         ]
       },
@@ -18308,7 +18387,8 @@
           "2026-11-27",
           "2026-11-30",
           "2026-12-02",
-          "2026-12-03"
+          "2026-12-03",
+          "2026-12-04"
         ],
         "series": [
           {
@@ -18455,7 +18535,8 @@
               16.2,
               16.1,
               17.2,
-              17.3
+              17.3,
+              17.4
             ]
           },
           {
@@ -18601,6 +18682,7 @@
               14.7,
               15.1,
               15.0,
+              16.2,
               16.2,
               16.2
             ]
@@ -18749,6 +18831,7 @@
               14.1,
               14.0,
               13.5,
+              13.4,
               13.4
             ]
           },
@@ -18896,7 +18979,8 @@
               7.99,
               8.05,
               7.79,
-              7.77
+              7.77,
+              7.91
             ]
           },
           {
@@ -19043,7 +19127,8 @@
               5.19,
               5.13,
               5.15,
-              5.16
+              5.16,
+              5.11
             ]
           },
           {
@@ -19190,7 +19275,8 @@
               5.42,
               5.46,
               5.24,
-              5.08
+              5.08,
+              4.97
             ]
           },
           {
@@ -19337,7 +19423,8 @@
               3.35,
               3.41,
               3.18,
-              3.11
+              3.11,
+              3.14
             ]
           },
           {
@@ -19484,154 +19571,8 @@
               2.56,
               2.62,
               2.57,
+              2.6,
               2.6
-            ]
-          },
-          {
-            "instrument": "Grindrod Ltd",
-            "weights": [
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.0,
-              0.09,
-              2.36,
-              2.38,
-              2.39,
-              2.4,
-              2.46,
-              2.48,
-              2.49,
-              2.46,
-              2.37,
-              2.41,
-              2.45,
-              2.42,
-              2.46,
-              2.5,
-              2.51,
-              2.49,
-              2.44,
-              2.43,
-              2.49,
-              1.96,
-              1.98,
-              1.99,
-              1.99,
-              1.97,
-              2.04,
-              2.04,
-              2.0,
-              2.01,
-              2.05,
-              2.06,
-              2.01,
-              2.1,
-              2.16,
-              2.06,
-              2.08,
-              2.11,
-              2.11,
-              2.12,
-              2.2,
-              2.22,
-              2.15,
-              2.12,
-              2.11,
-              2.08,
-              2.12,
-              2.17,
-              2.21,
-              2.23,
-              2.18,
-              2.16,
-              2.12,
-              2.09,
-              2.07,
-              2.02,
-              1.97,
-              1.71,
-              1.85,
-              1.83,
-              1.81,
-              1.83,
-              1.84,
-              1.9,
-              1.9,
-              1.91,
-              1.88,
-              1.91,
-              1.88,
-              1.91,
-              1.96,
-              1.97,
-              1.98,
-              2.03,
-              2.02,
-              2.02,
-              1.99,
-              2.0,
-              2.0,
-              2.04,
-              2.16,
-              2.18,
-              2.27,
-              2.35,
-              2.41,
-              2.39,
-              2.34,
-              2.28,
-              2.26,
-              2.25,
-              2.26,
-              2.28,
-              2.12,
-              2.05,
-              2.06,
-              2.1,
-              2.11,
-              2.08,
-              2.1,
-              2.16,
-              2.2,
-              2.18,
-              2.24,
-              2.2,
-              2.23,
-              2.29,
-              2.32,
-              2.39,
-              2.41,
-              2.39,
-              2.39,
-              2.4,
-              2.36,
-              2.38,
-              2.3,
-              2.29,
-              2.42,
-              2.38,
-              2.36,
-              2.32,
-              2.28,
-              2.31,
-              2.3,
-              2.3,
-              2.32,
-              2.31,
-              2.25,
-              2.33,
-              2.31,
-              2.28,
-              2.39,
-              2.38,
-              2.44,
-              2.33,
-              2.42
             ]
           },
           {
@@ -19778,6 +19719,155 @@
               2.43,
               2.54,
               2.44,
+              2.41,
+              2.48
+            ]
+          },
+          {
+            "instrument": "Grindrod Ltd",
+            "weights": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.09,
+              2.36,
+              2.38,
+              2.39,
+              2.4,
+              2.46,
+              2.48,
+              2.49,
+              2.46,
+              2.37,
+              2.41,
+              2.45,
+              2.42,
+              2.46,
+              2.5,
+              2.51,
+              2.49,
+              2.44,
+              2.43,
+              2.49,
+              1.96,
+              1.98,
+              1.99,
+              1.99,
+              1.97,
+              2.04,
+              2.04,
+              2.0,
+              2.01,
+              2.05,
+              2.06,
+              2.01,
+              2.1,
+              2.16,
+              2.06,
+              2.08,
+              2.11,
+              2.11,
+              2.12,
+              2.2,
+              2.22,
+              2.15,
+              2.12,
+              2.11,
+              2.08,
+              2.12,
+              2.17,
+              2.21,
+              2.23,
+              2.18,
+              2.16,
+              2.12,
+              2.09,
+              2.07,
+              2.02,
+              1.97,
+              1.71,
+              1.85,
+              1.83,
+              1.81,
+              1.83,
+              1.84,
+              1.9,
+              1.9,
+              1.91,
+              1.88,
+              1.91,
+              1.88,
+              1.91,
+              1.96,
+              1.97,
+              1.98,
+              2.03,
+              2.02,
+              2.02,
+              1.99,
+              2.0,
+              2.0,
+              2.04,
+              2.16,
+              2.18,
+              2.27,
+              2.35,
+              2.41,
+              2.39,
+              2.34,
+              2.28,
+              2.26,
+              2.25,
+              2.26,
+              2.28,
+              2.12,
+              2.05,
+              2.06,
+              2.1,
+              2.11,
+              2.08,
+              2.1,
+              2.16,
+              2.2,
+              2.18,
+              2.24,
+              2.2,
+              2.23,
+              2.29,
+              2.32,
+              2.39,
+              2.41,
+              2.39,
+              2.39,
+              2.4,
+              2.36,
+              2.38,
+              2.3,
+              2.29,
+              2.42,
+              2.38,
+              2.36,
+              2.32,
+              2.28,
+              2.31,
+              2.3,
+              2.3,
+              2.32,
+              2.31,
+              2.25,
+              2.33,
+              2.31,
+              2.28,
+              2.39,
+              2.38,
+              2.44,
+              2.33,
+              2.42,
               2.41
             ]
           }
@@ -20657,6 +20747,10 @@
         [
           "2026-12-03",
           76.21
+        ],
+        [
+          "2026-12-04",
+          78.05
         ]
       ],
       "EASYAI": [
@@ -21231,6 +21325,10 @@
         [
           "2026-12-03",
           71.3
+        ],
+        [
+          "2026-12-04",
+          72.83
         ]
       ],
       "EASYBF": [
@@ -21805,108 +21903,112 @@
         [
           "2026-12-03",
           81.62
+        ],
+        [
+          "2026-12-04",
+          82.17
         ]
       ]
     },
     "overlap": {
       "a": "EASYGE",
       "b": "EASYAI",
-      "overlap_pct": 54.74,
+      "overlap_pct": 54.83,
       "shared_count": 19,
       "rows": [
         {
           "instrument": "LUMENTUM HOL",
-          "EASYGE": 6.87,
-          "EASYAI": 6.94
+          "EASYGE": 6.97,
+          "EASYAI": 7.06
         },
         {
           "instrument": "COMFORT SYSTEMS",
-          "EASYGE": 5.57,
-          "EASYAI": 6.12
+          "EASYGE": 5.46,
+          "EASYAI": 6.01
         },
         {
           "instrument": "COHERENT CORP",
-          "EASYGE": 5.0,
-          "EASYAI": 4.73
-        },
-        {
-          "instrument": "BLOOM ENERGY C-A",
-          "EASYGE": 4.44,
-          "EASYAI": 4.95
+          "EASYGE": 5.04,
+          "EASYAI": 4.78
         },
         {
           "instrument": "FORMFACTOR INC",
-          "EASYGE": 4.64,
-          "EASYAI": 4.32
+          "EASYGE": 4.82,
+          "EASYAI": 4.49
         },
         {
-          "instrument": "QUANTA SERVICES",
-          "EASYGE": 3.36,
-          "EASYAI": 3.67
+          "instrument": "BLOOM ENERGY C-A",
+          "EASYGE": 4.35,
+          "EASYAI": 4.86
         },
         {
           "instrument": "MONOLITHIC POWER",
-          "EASYGE": 4.15,
-          "EASYAI": 2.66
+          "EASYGE": 4.3,
+          "EASYAI": 2.76
+        },
+        {
+          "instrument": "QUANTA SERVICES",
+          "EASYGE": 3.27,
+          "EASYAI": 3.58
         },
         {
           "instrument": "GE VERNOVA LLC",
-          "EASYGE": 2.02,
-          "EASYAI": 4.5
+          "EASYGE": 2.01,
+          "EASYAI": 4.51
         },
         {
           "instrument": "NVIDIA CORP",
-          "EASYGE": 3.04,
-          "EASYAI": 3.26
+          "EASYGE": 2.93,
+          "EASYAI": 3.16
         },
         {
           "instrument": "CIENA CORP",
-          "EASYGE": 3.5,
-          "EASYAI": 2.11
+          "EASYGE": 3.43,
+          "EASYAI": 2.08
         },
         {
           "instrument": "ONTO INNOVATION",
-          "EASYGE": 2.32,
-          "EASYAI": 3.01
-        },
-        {
-          "instrument": "ARGAN INC",
-          "EASYGE": 2.69,
-          "EASYAI": 2.27
+          "EASYGE": 2.36,
+          "EASYAI": 3.07
         },
         {
           "instrument": "TERADYNE INC",
-          "EASYGE": 2.36,
-          "EASYAI": 2.45
+          "EASYGE": 2.43,
+          "EASYAI": 2.53
+        },
+        {
+          "instrument": "ARGAN INC",
+          "EASYGE": 2.59,
+          "EASYAI": 2.19
         },
         {
           "instrument": "ADV ENERGY INDS",
-          "EASYGE": 1.35,
-          "EASYAI": 3.01
+          "EASYGE": 1.36,
+          "EASYAI": 3.05
         },
         {
           "instrument": "CREDO TECHNOLOGY GROUP HOLDI",
-          "EASYGE": 2.25,
-          "EASYAI": 1.95
+          "EASYGE": 2.2,
+          "EASYAI": 1.92
         },
         {
           "instrument": "VERTIV HOLDINGS",
-          "EASYGE": 2.49,
-          "EASYAI": 1.58
+          "EASYGE": 2.45,
+          "EASYAI": 1.56
         },
         {
           "instrument": "AIXTRON SE",
-          "EASYGE": 1.74,
+          "EASYGE": 1.73,
           "EASYAI": 1.47
         },
         {
           "instrument": "NEBIUS GROUP NV",
-          "EASYGE": 1.29,
-          "EASYAI": 1.32
+          "EASYGE": 1.41,
+          "EASYAI": 1.45
         },
         {
           "instrument": "TTM TECHNOLOGIES",
-          "EASYGE": 1.21,
+          "EASYGE": 1.2,
           "EASYAI": 1.03
         }
       ]
@@ -21922,19 +22024,19 @@
         {
           "instrument": "EGE ACTIVELY MANAGED ETF",
           "fund": "EASYGE",
-          "weight": 17.3
+          "weight": 17.4
         }
       ],
       "buckets": {
-        "Offshore equity": 28.55,
-        "SA equity": 34.64,
-        "Funds & bonds (direct)": 27.1,
-        "Cash": 9.42
+        "Offshore equity": 28.76,
+        "SA equity": 34.44,
+        "Funds & bonds (direct)": 27.18,
+        "Cash": 9.28
       },
       "currency": {
-        "ZAR": 66.42,
-        "USD": 32.12,
-        "EUR": 1.16
+        "ZAR": 66.27,
+        "USD": 32.22,
+        "EUR": 1.18
       },
       "rows": [
         {
@@ -21948,33 +22050,33 @@
         {
           "instrument": "New Gold Issuer Ltd",
           "currency": "ZAR",
-          "total": 7.77,
+          "total": 7.91,
           "sources": {
-            "Direct": 7.77
+            "Direct": 7.91
           }
         },
         {
           "instrument": "SATRIX NAS 100",
           "currency": "ZAR",
-          "total": 5.16,
+          "total": 5.11,
           "sources": {
-            "Direct": 5.16
+            "Direct": 5.11
           }
         },
         {
           "instrument": "CAPITEC LIMITED",
           "currency": "ZAR",
-          "total": 5.08,
+          "total": 4.97,
           "sources": {
-            "Direct": 5.08
+            "Direct": 4.97
           }
         },
         {
           "instrument": "Pan African Resource",
           "currency": "ZAR",
-          "total": 3.11,
+          "total": 3.14,
           "sources": {
-            "Direct": 3.11
+            "Direct": 3.14
           }
         },
         {
@@ -21986,15 +22088,15 @@
           }
         },
         {
-          "instrument": "Grindrod Ltd",
+          "instrument": "ANGLOGOLD ASHANTI PLC",
           "currency": "ZAR",
-          "total": 2.42,
+          "total": 2.48,
           "sources": {
-            "Direct": 2.42
+            "Direct": 2.48
           }
         },
         {
-          "instrument": "ANGLOGOLD ASHANTI PLC",
+          "instrument": "Grindrod Ltd",
           "currency": "ZAR",
           "total": 2.41,
           "sources": {
@@ -22002,109 +22104,109 @@
           }
         },
         {
-          "instrument": "Vukile Property Fund Ltd",
-          "currency": "ZAR",
-          "total": 2.33,
+          "instrument": "LUMENTUM HOL",
+          "currency": "USD",
+          "total": 2.36,
           "sources": {
-            "Direct": 2.33
+            "via EASYAI": 1.14,
+            "via EASYGE": 1.21
           }
         },
         {
-          "instrument": "LUMENTUM HOL",
-          "currency": "USD",
-          "total": 2.31,
+          "instrument": "Vukile Property Fund Ltd",
+          "currency": "ZAR",
+          "total": 2.32,
           "sources": {
-            "via EASYAI": 1.12,
-            "via EASYGE": 1.19
+            "Direct": 2.32
           }
         },
         {
           "instrument": "Fortress Real Estate Investments Limited B",
           "currency": "ZAR",
-          "total": 2.29,
+          "total": 2.3,
           "sources": {
-            "Direct": 2.29
+            "Direct": 2.3
           }
         },
         {
           "instrument": "Resilient Property Income Fund Ltd",
           "currency": "ZAR",
-          "total": 2.0,
+          "total": 1.98,
           "sources": {
-            "Direct": 2.0
+            "Direct": 1.98
           }
         },
         {
           "instrument": "COMFORT SYSTEMS",
           "currency": "USD",
-          "total": 1.96,
+          "total": 1.92,
           "sources": {
-            "via EASYAI": 0.99,
-            "via EASYGE": 0.96
+            "via EASYAI": 0.97,
+            "via EASYGE": 0.95
           }
         },
         {
           "instrument": "Anglo American Plc",
           "currency": "ZAR",
-          "total": 1.71,
+          "total": 1.7,
           "sources": {
-            "Direct": 1.71
+            "Direct": 1.7
           }
         },
         {
           "instrument": "COHERENT CORP",
           "currency": "USD",
-          "total": 1.63,
+          "total": 1.65,
           "sources": {
             "via EASYAI": 0.77,
-            "via EASYGE": 0.86
-          }
-        },
-        {
-          "instrument": "Glencore Xstrata Plc",
-          "currency": "ZAR",
-          "total": 1.59,
-          "sources": {
-            "Direct": 1.59
-          }
-        },
-        {
-          "instrument": "BLOOM ENERGY C-A",
-          "currency": "USD",
-          "total": 1.57,
-          "sources": {
-            "via EASYAI": 0.8,
-            "via EASYGE": 0.77
+            "via EASYGE": 0.88
           }
         },
         {
           "instrument": "FORMFACTOR INC",
           "currency": "USD",
-          "total": 1.5,
+          "total": 1.57,
           "sources": {
-            "via EASYAI": 0.7,
-            "via EASYGE": 0.8
+            "via EASYAI": 0.73,
+            "via EASYGE": 0.84
+          }
+        },
+        {
+          "instrument": "Glencore Xstrata Plc",
+          "currency": "ZAR",
+          "total": 1.56,
+          "sources": {
+            "Direct": 1.56
+          }
+        },
+        {
+          "instrument": "BLOOM ENERGY C-A",
+          "currency": "USD",
+          "total": 1.54,
+          "sources": {
+            "via EASYAI": 0.79,
+            "via EASYGE": 0.76
           }
         },
         {
           "instrument": "BOXER RETAIL LTD",
           "currency": "ZAR",
-          "total": 1.48,
+          "total": 1.46,
           "sources": {
-            "Direct": 1.48
+            "Direct": 1.46
           }
         },
         {
-          "instrument": "QUANTA SERVICES",
+          "instrument": "MONOLITHIC POWER",
           "currency": "USD",
-          "total": 1.18,
+          "total": 1.2,
           "sources": {
-            "via EASYAI": 0.59,
-            "via EASYGE": 0.58
+            "via EASYAI": 0.45,
+            "via EASYGE": 0.75
           }
         },
         {
-          "instrument": "Naspers Ltd - N Shares",
+          "instrument": "Lewis Group Ltd",
           "currency": "ZAR",
           "total": 1.17,
           "sources": {
@@ -22112,20 +22214,20 @@
           }
         },
         {
-          "instrument": "Lewis Group Ltd",
-          "currency": "ZAR",
-          "total": 1.16,
-          "sources": {
-            "Direct": 1.16
-          }
-        },
-        {
-          "instrument": "MONOLITHIC POWER",
+          "instrument": "QUANTA SERVICES",
           "currency": "USD",
           "total": 1.15,
           "sources": {
-            "via EASYAI": 0.43,
-            "via EASYGE": 0.72
+            "via EASYAI": 0.58,
+            "via EASYGE": 0.57
+          }
+        },
+        {
+          "instrument": "Naspers Ltd - N Shares",
+          "currency": "ZAR",
+          "total": 1.14,
+          "sources": {
+            "Direct": 1.14
           }
         },
         {
@@ -22148,55 +22250,55 @@
         {
           "instrument": "NVIDIA CORP",
           "currency": "USD",
-          "total": 1.05,
+          "total": 1.02,
           "sources": {
-            "via EASYAI": 0.53,
-            "via EASYGE": 0.53
+            "via EASYAI": 0.51,
+            "via EASYGE": 0.51
           }
         },
         {
           "instrument": "CIENA CORP",
           "currency": "USD",
-          "total": 0.95,
+          "total": 0.93,
           "sources": {
             "via EASYAI": 0.34,
-            "via EASYGE": 0.61
+            "via EASYGE": 0.6
           }
         },
         {
           "instrument": "ONTO INNOVATION",
           "currency": "USD",
-          "total": 0.89,
+          "total": 0.91,
           "sources": {
-            "via EASYAI": 0.49,
-            "via EASYGE": 0.4
-          }
-        },
-        {
-          "instrument": "ARGAN INC",
-          "currency": "USD",
-          "total": 0.83,
-          "sources": {
-            "via EASYAI": 0.37,
-            "via EASYGE": 0.47
+            "via EASYAI": 0.5,
+            "via EASYGE": 0.41
           }
         },
         {
           "instrument": "TERADYNE INC",
           "currency": "USD",
+          "total": 0.83,
+          "sources": {
+            "via EASYAI": 0.41,
+            "via EASYGE": 0.42
+          }
+        },
+        {
+          "instrument": "ARGAN INC",
+          "currency": "USD",
           "total": 0.81,
           "sources": {
-            "via EASYAI": 0.4,
-            "via EASYGE": 0.41
+            "via EASYAI": 0.35,
+            "via EASYGE": 0.45
           }
         }
       ]
     },
     "health": {
       "EASYAI": {
-        "snapshots": 142,
+        "snapshots": 143,
         "first": "2026-05-08",
-        "last": "2026-12-03",
+        "last": "2026-12-04",
         "days_since_last": 0,
         "gaps": [
           {
@@ -22208,9 +22310,9 @@
         "avg_total_weight": 99.83
       },
       "EASYBF": {
-        "snapshots": 142,
+        "snapshots": 143,
         "first": "2026-05-08",
-        "last": "2026-12-03",
+        "last": "2026-12-04",
         "days_since_last": 0,
         "gaps": [
           {
@@ -22222,9 +22324,9 @@
         "avg_total_weight": 99.72
       },
       "EASYGE": {
-        "snapshots": 142,
+        "snapshots": 143,
         "first": "2026-05-08",
-        "last": "2026-12-03",
+        "last": "2026-12-04",
         "days_since_last": 0,
         "gaps": [
           {
